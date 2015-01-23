@@ -1,11 +1,8 @@
 Welcome to the cmput410-project wiki!
 
-Team Members Contact Info
+Team Members / Contact Info
 ------------
 Cameron Alexander  
 cpalexan@ualberta.ca  
 780-863-3771  
 
-Daniel Phan
-djphan@ualberta.ca
-780-935-3155
