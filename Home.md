@@ -6,3 +6,6 @@ Cameron Alexander
 cpalexan@ualberta.ca  
 780-863-3771  
 
+Daniel Phan
+djphan@ualberta.ca
+780-935-3155
