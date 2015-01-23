@@ -10,6 +10,6 @@ Daniel Phan
 djphan@ualberta.ca  
 780-935-3155  
 
-Ana Marcu
-marcu@ualberta.ca
-780-710-4218
+Ana Marcu  
+marcu@ualberta.ca  
+780-710-4218  
