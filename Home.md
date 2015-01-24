@@ -14,6 +14,6 @@ Ana Marcu
 marcu@ualberta.ca  
 780-710-4218  
 
-Brian Trinh
-btrinh@ualberta.ca
+Brian Trinh  
+btrinh@ualberta.ca  
 780-995-5086
