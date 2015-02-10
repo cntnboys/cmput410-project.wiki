@@ -11,3 +11,5 @@ Database/server requests/getting posts on feed stream related things/ all relate
 
 UI and connectivity / retrieving and sending information to database/server and all related tasks / all related   usecases **(Cam,John,Brian)**  
 
+![](http://s27.postimg.org/ql17wsnqb/IMG_0557.jpg)
+
