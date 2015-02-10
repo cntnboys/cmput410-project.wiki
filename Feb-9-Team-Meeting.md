@@ -7,7 +7,7 @@ Feb 9
 
 Tasks to start
 --------------
-Database/server requests/getting posts on feed stream related things **(Ana and Daniel)**
+Database/server requests/getting posts on feed stream related things/ all related use cases **(Ana and Daniel)**
 
-UI and connectivity / retrieving and sending information to database/server and all related tasks **(Cam,John,Brian)**
+UI and connectivity / retrieving and sending information to database/server and all related tasks / all related usecases **(Cam,John,Brian)**
 
