@@ -22,7 +22,7 @@ git push origin your_branch_new
 ### Merging Changes to Master
 If you have created a new feature on a separate branch and are ready to add it to master:
 ```
-1) Go to: https://github.com/vbobey/302-MegaPidgeots/pulls
+1) Go to: https://github.com/cntnboys/cmput410-project to Pulls
 2) Click the "New Pull Request" Button
 3) Set "base" to master and set "compare" to your branch name
 4) Post the resulting pull request link to the slack for team members to see
