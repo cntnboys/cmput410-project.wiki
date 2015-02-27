@@ -10,17 +10,16 @@ Tables
   * location - charfield, max_length = 200
   * github - charfield, max_length = 200
   * twitter - charfield, max_length = 200
-  * facebook - charfield, max_length
+  * facebook - charfield, max_length = 200
 
 2. Friends  
-*
-*
-*
+  * inviter_id - foreignkey (user, author_id)
+  * invitee_id - foreignkey (user, author_id)
+  * status - booleanfield
 
 3. Posts
 
-
-4. Github Stream
-5. Twitter Stream
-6. Facebook Stream
+4. Github Stream  
+5. Twitter Stream  
+6. Facebook Stream  
 
