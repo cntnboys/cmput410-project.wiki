@@ -44,18 +44,27 @@ __Database model for posts, friends, and authors:__
 >   "date" datetime NOT NULL
 >);
 
-CREATE TABLE "friends" (
-    "id" integer NOT NULL PRIMARY KEY AUTOINCREMENT,
-    "inviter_id_id" integer NOT NULL REFERENCES "authors" ("author_id"),
-    "invitee_id_id" integer NOT NULL REFERENCES "authors" ("author_id"),
-    "status" bool NOT NULL,
-    UNIQUE ("inviter_id_id", "invitee_id_id")
-);
+>  CREATE TABLE "friends" (
 
-CREATE TABLE "authors" (
-    "author_id" integer NOT NULL PRIMARY KEY AUTOINCREMENT,
-    "author_uuid" char(32) NOT NULL UNIQUE,
-    "name" varchar(200) NOT NULL,
+>    "id" integer NOT NULL PRIMARY KEY AUTOINCREMENT,
+
+>    "inviter_id_id" integer NOT NULL REFERENCES "authors" ("author_id"),
+
+>    "invitee_id_id" integer NOT NULL REFERENCES "authors" ("author_id"),
+
+>    "status" bool NOT NULL,
+
+>    UNIQUE ("inviter_id_id", "invitee_id_id")
+
+>);
+
+>CREATE TABLE "authors" (
+
+>    "author_id" integer NOT NULL PRIMARY KEY AUTOINCREMENT,
+
+>    "author_uuid" char(32) NOT NULL UNIQUE,
+
+>    "name" varchar(200) NOT NULL,
     "username" varchar(30) NOT NULL UNIQUE,
     "image" varchar(250),
     "email" varchar(80) NOT NULL UNIQUE,
