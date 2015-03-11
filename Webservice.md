@@ -4,16 +4,16 @@ We have deployed our social distribution project on Heroku and it can be visited
 
 __How to connect to our database via settings.py:__
 
-DATABASES = {
-        'default': {
-        'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': 'deglt3tqs5mjfa',
-        'HOST': 'ec2-23-21-187-45.compute-1.amazonaws.com',
-        'USER': 'mwmqqmbieymuyq',
-        'PASSWORD' : '3D8Ruktp2PaYUFFvDE-2jKRhaD',
-        'PORT' : '5432',
-    }
-}
+>DATABASES = {
+>        'default': {
+>        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+>        'NAME': 'deglt3tqs5mjfa',
+>        'HOST': 'ec2-23-21-187-45.compute-1.amazonaws.com',
+>        'USER': 'mwmqqmbieymuyq',
+>        'PASSWORD' : '3D8Ruktp2PaYUFFvDE-2jKRhaD',
+>        'PORT' : '5432',
+>    }
+>}
 
 __Database model for posts, friends, and authors:__
 
