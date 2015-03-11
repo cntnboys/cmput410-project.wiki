@@ -12,11 +12,15 @@ Documentation
 Tests
 
 
+
+
+UPdate Tuesday
+-------
 2(done) Heroku  
 3(done) UI   
 7(done) Json  
-8(in progress) FQ post  
-9(in progress) f2f get  
+8(in progress almost done) FQ post  
+9(in progress almost done) f2f get  
 10(done) profile  
 11(done) authent  
 12(mostly done) restful posts  
