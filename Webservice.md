@@ -20,8 +20,7 @@ __How to connect to our database via settings.py:__
 
 >        'PORT' : '5432',
 
->    }
-
+>        }
 >}
 
 __Database model for posts, friends, and authors:__
