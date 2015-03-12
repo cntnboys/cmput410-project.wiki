@@ -121,8 +121,7 @@ __Example of a GET call to friends:__
 
 Essentially, when a GET is called to http://thought-bubble.herokuapp.com/friends we set an author object to the information of the current user
 
->myAuthorObject = Authors.objects.get(username=request.user, location="bubble")  
-# where location is our node.
+>myAuthorObject = Authors.objects.get(username=request.user, location="bubble")  #where location is our node.
 
 We then query our database for both 
 
