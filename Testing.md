@@ -6,7 +6,8 @@ Running tests
 
 The tests are categorized into test classes that correspond to the existing models as follows, with the different test cases included in each. When a model object is created, it is saved into the corresponding database table (a database is created and destroyed for the tests). The test methods do not rely on the results of previous test methods - needed objects created/updated as a setup before the test specific objects made and assertions coded. The methods assertTrue/assertFalse/assertEquals are used.
 
-Tests for Authors:
+Tests for Authors:  
+
 *Create author:
  - Create two different authors and check that they exist (one with not-required fields specified and the other with the not-required fields specified)
 *Create author restrictions not held:
