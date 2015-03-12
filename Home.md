@@ -23,6 +23,7 @@ Additional documentation notes can be found in our README.md (e.g. code referenc
 ## Team Meetings <a name= tm/>
 Team meeting documentation can be found here:    
 
-[February 12, 2015 - Git Tips[ (https://github.com/cntnboys/cmput410-project/wiki/GIt-Tips)
+[January 23, 2015 - Slack Communication](https://github.com/cntnboys/cmput410-project/wiki/Communication)
+[February 12, 2015 - Git Tips](https://github.com/cntnboys/cmput410-project/wiki/GIt-Tips)
 [March 6, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/Friday-March-6-Team-work-session-Notes)
 [March 9, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/March-9-Group-Project-Meeting)
