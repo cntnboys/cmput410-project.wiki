@@ -9,7 +9,7 @@ The tests are categorized into test classes that correspond to the existing mode
 ```Tests for Authors```:  
 
 ```Create author```:
- - Create two different authors and check that they exist (one with not-required fields specified and the other with the not-required fields specified)  
+ - Create two different authors and check that they exist (one with not-required fields (such as image) specified and the other with the not-required fields specified)  
 
 ```Create author restrictions not held```:
  - Create an author with an already existing username and check that record not created
@@ -24,7 +24,7 @@ The tests are categorized into test classes that correspond to the existing mode
 ```Tests for Posts```:  
 
 ```Create post```
- - Create two posts for an author, with different privacy settings and check that they exist (one with not-required fields specified and the other with the not-required fields specified)  
+ - Create two posts for an author, with different privacy settings and check that they exist (one with not-required fields (such as image) specified and the other with the not-required fields specified)  
 
 ```Create post restrictions not held```:
  - Create a post without referencing an author and check that record not created  
