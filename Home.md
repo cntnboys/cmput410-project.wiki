@@ -4,16 +4,16 @@
 Thought Bubble is a social blogging site developed using Django, Python, Ajax, JS, CSS/HTML, and the Restful Framework. It is currently under development and will link to two other similar social networking sites
 
 ## Project Part 0 <a name= p0/>
-1. The git repo can be found [here](https://github.com/cntnboys/cmput410-project)
+
+* The git repo can be found [here](https://github.com/cntnboys/cmput410-project)
 
 ## Project Part 1 <a name= p1/>
-1.
-2.
-3.
-[Test Cases and Testing](https://github.com/cntnboys/cmput410-project/wiki/Testing)
-[UI Mockup] (https://github.com/cntnboys/cmput410-project/wiki/UI-Mockup)
-[Webservice API and Documentation](https://github.com/cntnboys/cmput410-project/wiki/Webservice) 
-Additional documentation notes can be found in our README.md (e.g. code references, and resources and licensing).
+
+* [Test Cases and Testing](https://github.com/cntnboys/cmput410-project/wiki/Testing)
+* [UI Mockup] (https://github.com/cntnboys/cmput410-project/wiki/UI-Mockup)
+* [Webservice API and Documentation](https://github.com/cntnboys/cmput410-project/wiki/Webservice) 
+* Additional documentation notes can be found in our README.md (e.g. code references, and resources and licensing).
+
 ## Project Part 2 <a name= p2/>
 ## Project Part 3 <a name= p3/>
 
