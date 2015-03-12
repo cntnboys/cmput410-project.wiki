@@ -7,3 +7,4 @@
 * [Contact Information](https://github.com/cntnboys/cmput410-project/wiki/Contact-Information)
 * [Team Meetings](https://github.com/cntnboys/cmput410-project/wiki#tm)
     * [March 6, 2015](https://github.com/cntnboys/cmput410-project/wiki/Friday-March-6-Team-work-session-Notes)
+    * [March 9, 2015](https://github.com/cntnboys/cmput410-project/wiki/March-9-Group-Project-Meeting)
