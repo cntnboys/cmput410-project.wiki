@@ -66,6 +66,7 @@ __Database model for posts, friends, authors, and github:__
     );
 
 __JSON Examples for these three tables:__
+
     # Author JSON layout
     {"author":author
          { "author_id" : ..., 
