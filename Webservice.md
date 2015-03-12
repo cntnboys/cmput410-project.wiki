@@ -25,9 +25,8 @@ __How to connect to our database via settings.py:__
 
 __Database model for posts, friends, and authors:__
 
->CREATE TABLE "posts" (
-
->    "post_id" integer NOT NULL PRIMARY KEY AUTOINCREMENT,
+    CREATE TABLE "posts" (
+    "post_id" integer NOT NULL PRIMARY KEY AUTOINCREMENT,
 
 >    "post_uuid" char(32) NOT NULL UNIQUE,
 
