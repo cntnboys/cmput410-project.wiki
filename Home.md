@@ -19,8 +19,8 @@ Thought Bubble is a social blogging site developed using Django, Python, Ajax, J
 * The dev team can be contacted in our [wiki page found here](https://github.com/cntnboys/cmput410-project/wiki/Contact-Information)
 
 ## Team Meetings <a name= tm/>
-Team meeting documentation can be found here:  
-1.
-2. 
-3. [March 6, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/Friday-March-6-Team-work-session-Notes)
-4. [March 9, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/March-9-Group-Project-Meeting)
+Team meeting documentation can be found here:    
+
+[February 12, 2015 - Git Tips[ (https://github.com/cntnboys/cmput410-project/wiki/GIt-Tips)
+[March 6, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/Friday-March-6-Team-work-session-Notes)
+[March 9, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/March-9-Group-Project-Meeting)
