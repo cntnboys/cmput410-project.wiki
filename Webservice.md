@@ -23,7 +23,7 @@ __How to connect to our database via settings.py:__
 >        }
 >}
 
-__Database model for posts, friends, and authors:__
+__Database model for posts, friends, authors, and github:__
 
     CREATE TABLE "posts" (
     "post_id" integer NOT NULL PRIMARY KEY AUTOINCREMENT,
@@ -64,5 +64,52 @@ __Database model for posts, friends, and authors:__
     "date" datetime NOT NULL,
     "content" varchar(10000) NOT NULL
     );
-__JSON Examples for these three tables:__
 
+__JSON Examples for these three tables:__
+    # Author JSON layout
+    {"author":author
+         { "author_id" : ..., 
+           "author_uuid" : ...,
+           "name": ...,
+           "username": ...,
+           "image": ...,
+           "email": ...,
+           "location": ...,
+           "github": ...,
+           "twitter": ...,
+           "facebook": ...
+         }
+    }
+
+    # Friends JSON layout
+    # Friends contains Author JSON objects
+    {"friends":friends,
+        {< Author objects as shown above >,
+                      ...,
+                      ...,
+                      ...,
+        }
+    }
+
+    # Posts JSON layout
+    {"posts":posts,
+        {"post_id": ...,
+         "post_uuid": ...,
+         "author_id": ...,
+         "title": ...,
+         "content": ...,
+         "image": ...,
+         "privacy": ...,
+         "date": ...
+        }
+     }
+
+    # Github Streams JSON Layout
+    {"github":github,
+        {"gh_id": ...,
+         "gh_uuid": ...,
+         "author_id": ...,
+         "date": ...,
+         "content": ...
+        }
+     }
