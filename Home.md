@@ -18,6 +18,8 @@ Thought Bubble is a social blogging site developed using Django, Python, Ajax, J
 
 <a name=p2 />
 ## Project Part 2 
+
+
 <a name=p3 />
 ## Project Part 3 
 
