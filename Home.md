@@ -21,10 +21,13 @@ Additional documentation notes can be found in our README.md (e.g. code referenc
 * The dev team can be contacted in our [wiki page found here](https://github.com/cntnboys/cmput410-project/wiki/Contact-Information)
 
 ## Team Meetings <a name= tm/>
-Team meeting documentation can be found here:    
+Team meeting documentation can be found here:  
 
-[January 23, 2015 - Slack Communication](https://github.com/cntnboys/cmput410-project/wiki/Communication)
-[February 12, 2015 - Git Tips](https://github.com/cntnboys/cmput410-project/wiki/GIt-Tips)
-[February 16, 2015 - Running db off Django Manage.py](https://github.com/cntnboys/cmput410-project/wiki/db-Notes)
-[March 6, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/Friday-March-6-Team-work-session-Notes)
-[March 9, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/March-9-Group-Project-Meeting)
+* [January 23, 2015 - Slack Communication](https://github.com/cntnboys/cmput410-project/wiki/Communication)  
+* [February 12, 2015 - Git Tips](https://github.com/cntnboys/cmput410-project/wiki/GIt-Tips)  
+* [February 16, 2015 - Running db off Django Manage.py](https://github.com/cntnboys/cmput410-project/wiki/db-Notes)    * [February 16, 2015 - db Design](https://github.com/cntnboys/cmput410-project/wiki/db-Notes)  
+
+>Note the db design notes have been updated to include UUID in models.py. Please refer to this [file] (https://github.com/cntnboys/cmput410-project/blob/master/main/models.py)  
+
+* [March 6, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/Friday-March-6-Team-work-session-Notes)  
+* [March 9, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/March-9-Group-Project-Meeting)  
