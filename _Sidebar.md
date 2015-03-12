@@ -7,5 +7,6 @@
 * [Project Part 3]
 * [Contact Information](https://github.com/cntnboys/cmput410-project/wiki/Contact-Information)
 * [Team Meetings](https://github.com/cntnboys/cmput410-project/wiki#tm)
+    * [February 12, 2015 - Git Tips](https://github.com/cntnboys/cmput410-project/wiki/GIt-Tips) 
     * [March 6, 2015](https://github.com/cntnboys/cmput410-project/wiki/Friday-March-6-Team-work-session-Notes)
     * [March 9, 2015](https://github.com/cntnboys/cmput410-project/wiki/March-9-Group-Project-Meeting)
