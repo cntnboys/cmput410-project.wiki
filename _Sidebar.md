@@ -6,9 +6,9 @@
     * [UI Mockup](https://github.com/cntnboys/cmput410-project/wiki/UI-Mockup)
     * [Webservice API and Documentation](https://github.com/cntnboys/cmput410-project/wiki/Webservice)
     * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
-* [Project Part 2]
+* [Project Part 2](https://github.com/cntnboys/cmput410-project/wiki#p2)  
     * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
-* [Project Part 3]
+* [Project Part 3](https://github.com/cntnboys/cmput410-project/wiki#p3)  
     * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
 * [Contact Information](https://github.com/cntnboys/cmput410-project/wiki/Contact-Information)
 * [Team Meetings](https://github.com/cntnboys/cmput410-project/wiki#tm)
