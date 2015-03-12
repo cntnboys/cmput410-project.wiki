@@ -65,14 +65,22 @@ __Database model for posts, friends, and authors:__
 >    "author_uuid" char(32) NOT NULL UNIQUE,
 
 >    "name" varchar(200) NOT NULL,
-    "username" varchar(30) NOT NULL UNIQUE,
-    "image" varchar(250),
-    "email" varchar(80) NOT NULL UNIQUE,
-    "location" varchar(200) NOT NULL,
-    "github" varchar(200),
-    "twitter" varchar(200),
-    "facebook" varchar(200)
-);
+
+>    "username" varchar(30) NOT NULL UNIQUE,
+
+>    "image" varchar(250),
+
+>    "email" varchar(80) NOT NULL UNIQUE,
+
+>    "location" varchar(200) NOT NULL,
+
+>    "github" varchar(200),
+
+>    "twitter" varchar(200),
+
+>    "facebook" varchar(200)
+
+>);
 
 __JSON Examples for these three tables:__
 
