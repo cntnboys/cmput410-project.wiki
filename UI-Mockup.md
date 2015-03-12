@@ -1,10 +1,17 @@
 UI
 ===
+## Main Page
+![Imgur](http://i.imgur.com/YglSCmj.jpg)
+* Introduction to Thought Bubble. Blurbs?
 
-![](http://s21.postimg.org/urld78rt3/Intro_Page.png)
+## Login
+![Imgur](http://i.imgur.com/Rn9KtbR.jpg)  
 
-![](http://s22.postimg.org/hed4k2z1t/login.png)  
+## Registration
+![Imgur](http://i.imgur.com/CVKHGXM.jpg)
 
-![](http://s10.postimg.org/oo75dndix/mainpage.png)  
+## Posts and Friends
+![Imgur](http://i.imgur.com/E9u7UyX.jpg)
 
-![](http://s15.postimg.org/gf4nj043v/Profile.png)  
+## Edit Profile and Profile
+![Imgur](http://i.imgur.com/E9u7UyX.jpg)
