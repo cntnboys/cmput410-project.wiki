@@ -1,5 +1,5 @@
-* Project: Distributed Social Networking
-** Description
+# Project: Distributed Social Networking
+## Description
    
    The web is fundamentally interconnected and peer to peer. There's
    no really great reason why we should all use facebook.com or
@@ -21,66 +21,62 @@
    We won't be adding much in the way of encryption or security to
    this platform. We're keeping it simple and restful.
 
-   Choose at least 2 other groups to work with
-*** Project Parts 
+  Choose at least 2 other groups to work with
+
+### Project Parts 
     - Part 0 - sign up a repo
     - Part 1 - 1/2 way implementation
     - Part 2 - Connect with Groups
     - Part 3 - Finish it off!
 
-** Collaboration
-   - You may consult with others but the submission should be your
-     own team's source code.
-   - You may work with 4 other students (groups of 5)
-   - Work will be submitted together
-   - Collaboration must be documented in the README.md file
-   - Any external source code must be referenced and documented in
-     the README.md file
-   - You make collaborate/consult with other groups in order to get
-     your webservices to integrate with each other
+### Collaboration  
+    - You may consult with others but the submission should be your own team's source code.
+    - You may work with 4 other students (groups of 5)
+    - Work will be submitted together
+    - Collaboration must be documented in the README.md file
+    - Any external source code must be referenced and documented in the README.md file
+    - You make collaborate/consult with other groups in order to get your webservices to integrate with each other
 
-** User Stories
-   
+### User Stories
    - [X] As an author I want to make posts.
-   - [?] As an author, posts I create can link to images.
-     (Currently can upload images?)
+   - [?] As an author, posts I create can link to images. (Currently can upload images?)
    - [X] As a server admin, images can be hosted on my server.
-   - [] As an author, posts I create be private to me
-   - [] As an author, posts I create be private to another author
-   - [] As an author, posts I create be private to my friends
-   - [] As an author, posts I create be private to friends of friends
-   - [] As an author, posts I create be private to only friends on my host
+   - [ ] As an author, posts I create be private to me
+   - [ ] As an author, posts I create be private to another author
+   - [ ] As an author, posts I create be private to my friends
+   - [ ] As an author, posts I create be private to friends of friends
+   - [ ] As an author, posts I create be private to only friends on my host
    - [X] As an author, posts I create can be public
    - [X] As an author, posts I make can be in simple plain text
-   - [] As an author, posts I make can be in markdown (commonMark is good)
+   - [ ] As an author, posts I make can be in markdown (commonMark is good)
    - [X] As an author, I want a consistent identity per server
    - [X] As a server admin, I want to host multiple authors on my server
-   - [] As a server admin, I want to share or not share posts with users
+   - [ ] As a server admin, I want to share or not share posts with users
      on other servers.
-   - [] As a server admin, I want to share or not share images with users
+   - [ ] As a server admin, I want to share or not share images with users
      on other servers.
-   - [] As an author, I want to pull in my github activity to my "stream"
+   - [ ] As an author, I want to pull in my github activity to my "stream"
    - [X] As an author, I want to post posts to my "stream"
-   - [] As an author, I want to delete my own posts.
+   - [ ] As an author, I want to delete my own posts.
    - [X] As an author, I want to befriend local authors
-   - [] As an author, I want to befriend remote authors
+   - [ ] As an author, I want to befriend remote authors
    - [X] As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
-   - [] As an author, I want un-befriend local and remote authors
-   - [] As an author, I want to be able to use my web-browser to manage
+   - [ ] As an author, I want un-befriend local and remote authors
+   - [ ] As an author, I want to be able to use my web-browser to manage
      my profile
-   - [] As an author, I want to be able to use my web-browser to manage/author
+   - [ ] As an author, I want to be able to use my web-browser to manage/author
      my posts
    - [X] As a server admin, I want to be able add, modify, and remove
      authors.
-   - [] As a server admin, I want to be able allow users to sign up but
+   - [ ] As a server admin, I want to be able allow users to sign up but
      require my OK to finally be on my server
-   - [] As a server admin, I don't want to do heavy setup to get the
+   - [ ] As a server admin, I don't want to do heavy setup to get the
      posts of my author's friends.
    - [?] As a server admin, I want a restful interface for most operations
      # In Progress
-   - [] As an author, other authors cannot modify my data
+   - [ ] As an author, other authors cannot modify my data
    - [] As an author, I want to comment on posts that I can access
    - [] As an author, my server will know about my friends
    - [] As an author, When I befriend someone it follows them, only when
@@ -98,7 +94,7 @@
    - [] As a server admin, I can disable the node to node interfaces for
      connections that are not authenticated!
 
-** Main Concepts
+### Main Concepts
    - Author
      - makes posts
      - makes friends
@@ -120,8 +116,7 @@
    - FOAF
      - Friend of a friend
 
-** Requirements
-
+### Requirements
    - [?] Implement the webservice as described in the user stories
      # Ongoing
    - [?] Provide a webservice interface that is restful
@@ -181,12 +176,13 @@
    
    This spec is subject to change!
 
-** Marking
-*** Project Part 0
+## Marking
+### Project Part 0
     - 1 mark
-    - [ X 4-5 CCIDs
+    - [X] 4-5 CCIDs
     - [X] 1 Github repo with a README and LICENSE
-*** Project Part 1
+
+### Project Part 1
     - 10 Marks (scaled to 7 marks)
     - Code Base 3 marks
       - Excellent 3: Excellent effort. Relatively consistent. At least ½
@@ -196,38 +192,45 @@
       - Satisfactory 1: Codebase in places. Passes some tests. Some
         parts run
       - Unsatisfactory 0: Does not meet Satisfactory level
+
     - Test Cases 1
       - Excellent 1: System is well tested
       - Good 1: System has some tests
       - Unsatisfactory 0: test cases are inappropriate
       - Unsatisfactory 0: Missing test cases
+
     - UI 2
       - Excellent 2: UI Exists and is coherent. Shows evidence of
         planning.
       - Good 1: UI Exists. Very rough.
       - Unsatisfactory 0: UI is missing
+
     - Tool Use 1
       - Excellent 1: Use of at least Git is Evidence and Obvious
       - Good 1: Frequent but inconsistent use of Git, etc.
       - Satisfactory 0: Infrequent use of Git, etc.
       - Unsatisfactory 0: Lack of tool use
+
     - TA Demo 1
       - Excellent 1: Coherent demo, shows off features. Limited snags.
       - Good 1: Coherent demo, shows off features. Some snags.
       - Satisfactory/Unsatisfactory 0: Undemoable, weak presentation
+
     - Web Service API & Documentation 2
       - Excellent 1: Documented, adheres to requirements to augments
         them with compatibility
       - Good 1: Documented, exists, tries to adhere to requirements
       - Satisfactory 0: Some of the webservice exists
       - Unsatisfactory 0:
+
     - Design 1
       - Excellent 1: Adheres to standards, well designed
       - Good 1: Adheres to standards somewhat, some awkward parts
       - Satisfactory 0: Some good parts, some nasty parts
       - Unsatisfactory 0: Little effort went into documenting and
         designing the project
-*** Project Part 2: The web service 
+
+### Project Part 2: The web service 
     - 5 Marks
     - Web Service API & Documentation 1
       - Excellent 1: Documented, adheres to requirements to augments
@@ -235,6 +238,7 @@
       - Good 1: Documented, exists, tries to adhere to requirements
       - Satisfactory 0: Some of the webservice exists
       - Unsatisfactory 0:
+
     - Web Service Coordination 3
       - Excellent 3: Web service coordinates with 1+ other group
         projects successfully. Most interoperation requirements met.
@@ -251,7 +255,7 @@
       - Unsatisfactory 0: Little effort went into documenting and
         designing the project
         
-*** Project Part 3
+### Project Part 3
     - 20 Marks
     - Code Base 3 marks
       - Excellent 3: Excellent effort. Relatively consistent. At least 90%
