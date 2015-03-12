@@ -5,8 +5,11 @@
     * [Test Cases and Testing](https://github.com/cntnboys/cmput410-project/wiki/Testing)
     * [UI Mockup](https://github.com/cntnboys/cmput410-project/wiki/UI-Mockup)
     * [Webservice API and Documentation](https://github.com/cntnboys/cmput410-project/wiki/Webservice)
+    * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
 * [Project Part 2]
+    * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
 * [Project Part 3]
+    * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
 * [Contact Information](https://github.com/cntnboys/cmput410-project/wiki/Contact-Information)
 * [Team Meetings](https://github.com/cntnboys/cmput410-project/wiki#tm)
     * [January 23, 2015 - Slack Login](https://github.com/cntnboys/cmput410-project/wiki/Communication)
