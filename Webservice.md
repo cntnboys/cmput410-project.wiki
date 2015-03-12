@@ -115,7 +115,8 @@ __JSON Examples for these three tables:__
         }
      }
     # Use the table references above for the types of each of these fields
-    Example of how a get to friends is made can be found in the friends function in views.py.
-    Essentially, when a GET is called to http://thought-bubble.herokuapp.com/friends we set an author object to the information of the current user
+
+__Example of how a get to friends is made can be found in the friends function in views.py:__
+Essentially, when a GET is called to http://thought-bubble.herokuapp.com/friends we set an author object to the information of the current user
     >myAuthorObject = Authors.objects.get(username=request.user, location="bubble") # where location is our node
     we then query our database for both Friends.objects.filter(inviter_id=myAuthorObject) and Friends.objects.filter(invitee_id=myAuthorObject). If these are found we check for the status flag, which if true means those two authors are currently friends and this author object is appended to a list called 'items'. Items is then rendered to our template which makes it usable in our html page.
