@@ -25,5 +25,6 @@ Team meeting documentation can be found here:
 
 [January 23, 2015 - Slack Communication](https://github.com/cntnboys/cmput410-project/wiki/Communication)
 [February 12, 2015 - Git Tips](https://github.com/cntnboys/cmput410-project/wiki/GIt-Tips)
+[February 16, 2015 - Running db off Django Manage.py](https://github.com/cntnboys/cmput410-project/wiki/db-Notes)
 [March 6, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/Friday-March-6-Team-work-session-Notes)
 [March 9, 2015 Team Meeting Notes] (https://github.com/cntnboys/cmput410-project/wiki/March-9-Group-Project-Meeting)
