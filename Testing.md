@@ -1,5 +1,60 @@
 Running tests
 ==============
 * Our test are located in a file called ```tests.py``` in the file path: ```main/tests.py```
-* We are using built in Django testing module.
+* We are using built in Django testing module (TestCase).
 * To run tests do: ```python manage.py test main```
+
+The tests are categorized into test classes that correspond to the existing models as follows, with the different test cases included in each. When a model object is created, it is saved into the corresponding database table (a database is created and destroyed for the tests). The test methods do not rely on the results of previous test methods - needed objects created/updated as a setup before the test specific objects made and assertions coded. The methods assertTrue/assertFalse/assertEquals are used.
+
+Tests for Authors:
+*Create author:
+ - Create two different authors and check that they exist (one with not-required fields specified and the other with the not-required fields specified)
+*Create author restrictions not held:
+ - Create an author with an already existing username and check that record not created
+ - Create an author with an already existing email and check that record not created
+*Update author:
+ - Update the username of an existing author and check that the old version no longer exists, but the same record is updated
+*Delete author:
+ - Delete an existing author and try to access the record that no longer exists (also that the number of authors is less by one)
+ 
+Tests for Posts:
+*Create post:
+ - Create two posts for an author, with different privacy settings and check that they exist (one with not-required fields specified and the other with the not-required fields specified)
+*Create post restrictions not held:
+ - Create a post without referencing an author and check that record not created
+*Update post:
+ - Update the content and privacy setting of an existing post and check that the old version no longer exists, but the same record is updated
+*Delete author:
+ - Delete an existing post and try to access the record that no longer exists (also that the number of posts is less by one)
+
+Tests for Friends:
+*Create friends relationship as 'following':
+ - Create a friends record for two authors with a flag status suggesting a 'follow' relationship (pending friendship) and check that the new record exists
+*Create friends relationship as 'friends':
+ - Create a friends record for two authors with a flag status suggesting a 'friends' relationship and check that the new record exists
+*Create a friends record restrictions not held:
+ - Create a friends record with two authors that already exist together in a friends record (should be unique together) and check that record not created
+ - Create a friends record but provide only one author, not two, and check that record not created
+*Update friends:
+ - Update the status of an existing friends record, from 'follow' (status=false) to 'friends' (status=true) and check that the old version no longer exists, but the same record is updated
+*Delete friends:
+ - Delete an existing friends record and try to access the record that no longer exists (also that the number of friends records is less by one)
+
+Tests for Comments (of posts):
+*Create comment:
+ - Create a comment of an author for a post and check that the new record exists
+*Create comment restrictions not held:
+ - Create a comment without referencing an author and check that record not created
+ - Create a comment without referencing a post and check that record not created
+*Update comment:
+ - Update an existing comment's content and check that the old version no longer exists, but the same record is updated
+*Delete comment:
+ - Delete an existing comment and try to access the record that no longer not exist (also that the number of comments is less by one)
+
+Test Delete Author Delete on Cascade:
+*Delete author delete on cascade:
+ - Create two authors
+ - Create a friends relationship
+ - Create a post for one author
+ - Create a comment for a post (by same author)
+ - Delete the author and check that only one author exists, and the friends/post/comment no longer exist
