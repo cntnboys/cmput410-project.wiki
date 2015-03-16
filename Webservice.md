@@ -133,7 +133,9 @@ template which makes it usable in our html page.
 __Request and Response Example:__
 
 > GET /main/friends/ HTTP/1.1
+
 > Host: thought-bubble.herokuapp.com
+
 > Content-Type: application/json
 
 
