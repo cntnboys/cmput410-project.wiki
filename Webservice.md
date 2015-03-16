@@ -145,3 +145,18 @@ __Request and Response Example:__
         }
     } # If inviter_id and invitee_id are friends status is true
 
+> GET /main/ali/posts/ HTTP/1.1  
+> Host: thought-bubble.herokuapp.com  
+> Content-Type: application/json
+
+    {"posts":posts,
+        {"post_id": 1,
+         "post_uuid": "b3a4098b5de94dd08d1672726737a27b",
+         "author_id": < Author objects as shown above >,
+         "title": "Hey, this is a new post",
+         "content": "This is the post's content.",
+         "image": "/media/PostImages/cat.jpg",
+         "privacy": "Public",
+         "date": "2015-03-14T03:02:23.435234Z"
+        }
+     }
