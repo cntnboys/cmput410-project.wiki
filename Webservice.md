@@ -129,3 +129,19 @@ We then query our database for both
 
 If these are found we check for the status flag, which if true means those two authors are currently friends and this author object is appended to a list called 'items'. Items is then rendered to our 
 template which makes it usable in our html page.
+
+__Request and Response Example:__
+
+> GET /main/friends/ HTTP/1.1
+> Host: thought-bubble.herokuapp.com
+> Content-Type: application/json
+
+
+    {"friends":friends,
+        {"id": 1,
+         "inviter_id":< Author objects as shown above >,
+         "invitee_id":< Author objects as shown above >,
+         "status": True
+        }
+    } # If inviter_id and invitee_id are friends status is true
+
