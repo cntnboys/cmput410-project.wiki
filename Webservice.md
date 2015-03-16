@@ -65,7 +65,7 @@ __Database model for posts, friends, authors, and github:__
     "content" varchar(10000) NOT NULL
     );
 
-__JSON Examples for these three tables:__
+__JSON Examples for these four tables:__
 
     # Author JSON layout
     {"author":author
@@ -116,19 +116,6 @@ __JSON Examples for these three tables:__
      }
     # Use the table references above for the types of each of these fields
 
-__Example of a GET call to friends:__
-
-
-Essentially, when a GET is called to http://thought-bubble.herokuapp.com/friends we set an author object to the information of the current user
-
->myAuthorObject = Authors.objects.get(username=request.user, location="bubble")  #where location is our node.
-
-We then query our database for both 
-
->Friends.objects.filter(inviter_id=myAuthorObject) and Friends.objects.filter(invitee_id=myAuthorObject).
-
-If these are found we check for the status flag, which if true means those two authors are currently friends and this author object is appended to a list called 'items'. Items is then rendered to our 
-template which makes it usable in our html page.
 
 __Request and Response Example:__
 
@@ -218,3 +205,17 @@ https://thought-bubble.herokuapp.com/friendrequest/
          "status": False
         }
     } # Status is false until the invitee follows back
+
+__Example of how we deal with our Author Objects in views.py:__
+
+
+Essentially, when a GET is called to http://thought-bubble.herokuapp.com/friends we set an author object to the information of the current user
+
+>myAuthorObject = Authors.objects.get(username=request.user, location="bubble")  #where location is our node.
+
+We then query our database for both 
+
+>Friends.objects.filter(inviter_id=myAuthorObject) and Friends.objects.filter(invitee_id=myAuthorObject).
+
+If these are found we check for the status flag, which if true means those two authors are currently friends and this author object is appended to a list called 'items'. Items is then rendered to our 
+template which makes it usable in our html page.
