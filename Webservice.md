@@ -132,6 +132,8 @@ template which makes it usable in our html page.
 
 __Request and Response Example:__
 
+__Get list of current user's friends:__
+https://thought-bubble.herokuapp.com/main/friends/
 > GET /main/friends/ HTTP/1.1  
 > Host: thought-bubble.herokuapp.com  
 > Content-Type: application/json
@@ -145,6 +147,8 @@ __Request and Response Example:__
         }
     } # If inviter_id and invitee_id are friends status is true
 
+__Get all posts visible to User:__
+https://thought-bubble.herokuapp.com/main/{USER_ID}/posts/
 > GET /main/ali/posts/ HTTP/1.1  
 > Host: thought-bubble.herokuapp.com  
 > Content-Type: application/json
@@ -159,4 +163,23 @@ __Request and Response Example:__
          "privacy": "Public",
          "date": "2015-03-14T03:02:23.435234Z"
         }
-     }
+     } # Other posts are grabbed according to date and if this post should be visible to user
+
+__Post new author:__
+> POST /main/{USERNAME}/{USER_ID}/ HTTP/1.1  
+> Host: thought-bubble.herokuapp.com  
+> Content-Type: application/json
+
+    {"author":author
+         { "author_id" : 1, 
+           "author_uuid" : "abfa9f0424be4121919b190dd047f3a3",
+           "name": "Chun Han Lee",
+           "username": "chunhan",
+           "image": "/media/PostImages/cat.jpg",
+           "email": "chunhan@ualberta.ca",
+           "location": "bubble",
+           "github": "chunhan",
+           "twitter": "chunhan",
+           "facebook": "chunhan"
+         }
+    }
