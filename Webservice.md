@@ -148,7 +148,7 @@ https://thought-bubble.herokuapp.com/main/friends/
     } # If inviter_id and invitee_id are friends status is true
 
 __Get all posts visible to User:__  
-https://thought-bubble.herokuapp.com/main/{USER_ID}/posts/
+https://thought-bubble.herokuapp.com/main/{USERNAME}/posts/
 > GET /main/ali/posts/ HTTP/1.1  
 > Host: thought-bubble.herokuapp.com  
 > Content-Type: application/json
@@ -186,8 +186,8 @@ https://thought-bubble.herokuapp.com/main/register/
     }
 
 __Get user's profile page:__  
-https://thought-bubble.herokuapp.com/main/chunhan/abfa9f0424be4121919b190dd047f3a3/
-> GET /main/{USERNAME}/{USER_ID}/ HTTP/1.1  
+https://thought-bubble.herokuapp.com/main/{USERNAME}/{USER_ID}/
+> GET /main/chunhan/abfa9f0424be4121919b190dd047f3a3/ HTTP/1.1  
 > Host: thought-bubble.herokuapp.com  
 > Content-Type: application/json
 
