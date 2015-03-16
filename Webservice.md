@@ -145,7 +145,7 @@ https://thought-bubble.herokuapp.com/main/friends/
          "invitee_id":< Author objects as shown above >,
          "status": True
         }
-    } # If inviter_id and invitee_id are friends status is true
+    } # Status true means they are friends; if false then only follower relationship  
 
 __Get all posts visible to User:__  
 https://thought-bubble.herokuapp.com/main/{USERNAME}/posts/
@@ -163,7 +163,7 @@ https://thought-bubble.herokuapp.com/main/{USERNAME}/posts/
          "privacy": "Public",
          "date": "2015-03-14T03:02:23.435234Z"
         }
-     } # Other posts are grabbed according to date and if this post should be visible to user
+     } # Other posts are grabbed according to date and if this post should be visible to user  
 
 __New Author is Registered:__  
 https://thought-bubble.herokuapp.com/main/register/
@@ -183,7 +183,7 @@ https://thought-bubble.herokuapp.com/main/register/
            "twitter": "chunhan",
            "facebook": "chunhan"
          }
-    }
+    }  
 
 __Get user's profile page:__  
 https://thought-bubble.herokuapp.com/main/{USERNAME}/{USER_ID}/
@@ -203,7 +203,7 @@ https://thought-bubble.herokuapp.com/main/{USERNAME}/{USER_ID}/
            "twitter": "chunhan",
            "facebook": "chunhan"
          }
-    }
+    }  
 
 __Get all friend requests for the current user:__  
 https://thought-bubble.herokuapp.com/friendrequest/
