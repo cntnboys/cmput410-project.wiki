@@ -175,7 +175,7 @@ __Responds with:__
             "title": "", 
             "visability": "PUBLIC"
         }
-        
+---  
 __Make a friend request POST:__ 
 
 POST to http://thought-bubble.herokuapp.com/newfriendrequest
@@ -201,6 +201,7 @@ POST to http://thought-bubble.herokuapp.com/newfriendrequest
     }'
 
 __Responds with:__
+
     200 OK
     
 
