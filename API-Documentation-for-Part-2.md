@@ -176,7 +176,7 @@ __Responds with:__
             "visability": "PUBLIC"
         }
 ---  
-__Make a friend request POST:__ 
+__5.Make a friend request POST:__ 
 
 POST to http://thought-bubble.herokuapp.com/newfriendrequest
 
