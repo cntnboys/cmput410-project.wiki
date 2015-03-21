@@ -114,7 +114,7 @@ __Responds with:__
                 ] 
      }
 
-__ 4. GET Post if FOAF: __
+__4. GET Post if FOAF:__
 
 POST to  http://thought-bubble.herokuapp.com/main/Foafvis/
 
