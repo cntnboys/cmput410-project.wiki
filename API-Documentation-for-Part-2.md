@@ -1,7 +1,7 @@
 This will document how other groups access our data in the form specified in example-article.json.
 
->ask a service if anyone in the list is a friend
->POST to http://thought-bubble.herokuapp.com/friends/9de17f29c12e8f97bcbbd34cc908f1baba40658e
+__Ask a service if anyone in the list is a friend:__
+POST to http://thought-bubble.herokuapp.com/friends/9de17f29c12e8f97bcbbd34cc908f1baba40658e
 
 >POST /main/checkfriends/?user=ef6728777e36445d8d45d9d5125dc4c6 HTTP/1.1
 
@@ -20,8 +20,7 @@ This will document how other groups access our data in the form specified in exa
       "71582e8e0b0440d8b2cd9a5776d64c05" ]
     }'
 
-__Responds with:___   
-
+__Responds with:__   
     {"query": "friends", 
      "author": "ef6728777e36445d8d45d9d5125dc4c6",
      "friends": [
