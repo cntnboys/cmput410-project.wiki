@@ -113,10 +113,16 @@ __Responds with:__
                      "71582e8e0b0440d8b2cd9a5776d64c05"
                 ] 
      }
-
+----
 __4. GET Post if FOAF:__
 
 POST to  http://thought-bubble.herokuapp.com/main/Foafvis/
+
+>POST /main/Foafvis/ HTTP/1.1
+
+>Host: thought-bubble.herokuapp.com
+
+>Content-Type: application/json
 
     curl http://127.0.0.1:8000/main/Foafvis/  -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d '{"query":"getpost",
     "id":"85e54cf61c8d45c5ac0d7aa31d563ab0",
