@@ -30,3 +30,59 @@ __Responds with:__
                      "71582e8e0b0440d8b2cd9a5776d64c05"
                 ] 
      }
+
+__Get all posts marked public on the server:__
+
+GET to http://thought-bubble.herokuapp.com/main/getposts/
+
+>GET /main/getposts HTTP/1.1
+
+>Host: thought-bubble.herokuapp.com
+
+>Content-Type: application/json
+
+http://thought-bubble.herokuapp.com/main/getposts/
+
+curl --request GET 'http://127.0.0.1:8000/main/getposts/'
+
+__Reponds with:__
+    {
+    "posts": [
+        {
+            "author": {
+                "displayname": "user1", 
+                "host": "thought-bubble.herokuapp.com", 
+                "id": "ef6728777e36445d8d45d9d5125dc4c6", 
+                "url": "thought-bubble.herokuapp.com/main/ng1/ef6728777e36445d8d45d9d5125dc4c6/"
+            }, 
+            "comments": [],  # No comments
+            "content": "This is the first post!", 
+            "content-type": "", 
+            "description": "", 
+            "guid": "85e54cf61c8d45c5ac0d7aa31d563ab0", 
+            "origin": "", 
+            "pubdate": "2015-03-20 06:31:16.069854+00:00", 
+            "source": "", 
+            "title": "", 
+            "visability": "PUBLIC"
+        }, 
+        {
+            "author": {
+                "displayname": "user3", 
+                "host": "thought-bubble.herokuapp.com", 
+                "id": "9e4ac346d9874b7fba14f27b26ae45bb", 
+                "url": "thought-bubble.herokuapp.com/main/ng3/9e4ac346d9874b7fba14f27b26ae45bb/"
+            }, 
+            "comments": [], 
+            "content": "Cool! This is the second post", 
+            "content-type": "", 
+            "description": "", 
+            "guid": "99d0603341fe4c49ab6edb8b5a9eaf55", 
+            "origin": "", 
+            "pubdate": "2015-03-20 06:32:31.405191+00:00", 
+            "source": "", 
+            "title": "", 
+            "visability": "PUBLIC"
+        }
+        ]
+    }
