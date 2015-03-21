@@ -60,7 +60,7 @@ __Get a reponse if friends or not__:
 
 GET to
 
-http://thought-bubble.herokuapp.com/main/getfriendstatus/?user=<user1>/<user2>
+http://thought-bubble.herokuapp.com/main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb/
 
 >GET /main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb/ HTTP/1.1
 
@@ -68,9 +68,10 @@ http://thought-bubble.herokuapp.com/main/getfriendstatus/?user=<user1>/<user2>
 
 >Content-Type: application/json
 
-    curl --request Gs/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb'
+    curl --request GET /main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb'
 
-    __Responds with:__
+__Responds with:__
+
     {"query": "friends"
      "authors": [
          "ef6728777e36445d8d45d9d5125dc4c6", 
