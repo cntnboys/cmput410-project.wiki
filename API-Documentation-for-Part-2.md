@@ -176,5 +176,31 @@ __Responds with:__
             "visability": "PUBLIC"
         }
         
+__Make a friend request POST:__ 
+
+POST to http://thought-bubble.herokuapp.com/newfriendrequest
+
+>POST /main/newfriendrequest/ HTTP/1.1
+
+>Host: thought-bubble.herokuapp.com
+
+>Content-Type: application/json
+
+    curl http://127.0.0.1:8000/main/newfriendrequest/  -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d '{"query":"friendrequest",
+    "author":{
+    "id":"8d919f29c12e8f97bcbbd34cc908f19ab9496989",
+    "host":"http://127.0.0.1:8000/",
+    "displayname":"Greg"
+    },
+    "friend": {
+                 "id":"ef6728777e36445d8d45d9d5125dc4c6",
+                 "host":"http://127.0.0.1:8000/",
+                 "displayname":"Lara",
+                 "url":"http://127.0.0.1:8000/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e"
+           }
+    }'
+
+__Responds with:__
+    200 OK
     
 
