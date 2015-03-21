@@ -43,9 +43,10 @@ GET to http://thought-bubble.herokuapp.com/main/getposts/
 
 http://thought-bubble.herokuapp.com/main/getposts/
 
-curl --request GET 'http://127.0.0.1:8000/main/getposts/'
+    curl --request GET 'http://127.0.0.1:8000/main/getposts/'
 
 __Reponds with:__
+
     {
     "posts": [
         {
