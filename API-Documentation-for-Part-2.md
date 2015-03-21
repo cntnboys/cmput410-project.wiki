@@ -68,7 +68,7 @@ http://thought-bubble.herokuapp.com/main/getfriendstatus/?user=ef6728777e36445d8
 
 >Content-Type: application/json
 
-    curl --request GET /main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb'
+    curl --request GET '/main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb'
 
 __Responds with:__
 
