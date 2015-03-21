@@ -1,6 +1,6 @@
 This will document how other groups access our data in the form specified in example-article.json.
 
-__Get all posts marked public on the server:__
+__1. Get all posts marked public on the server:__
 
 GET to http://thought-bubble.herokuapp.com/main/getposts/
 
@@ -55,8 +55,8 @@ __Reponds with:__
         }
         ]
     }
-
-__Get a reponse if friends or not__:
+---
+__2.Get a reponse if friends or not__:
 
 GET to
 
@@ -80,8 +80,8 @@ __Responds with:__
      # or NO
      "friends": "YES" 
     }
-
-__Ask a service if anyone in the list is a friend:__
+---
+__3.Ask a service if anyone in the list is a friend:__
 
 POST to 
 
