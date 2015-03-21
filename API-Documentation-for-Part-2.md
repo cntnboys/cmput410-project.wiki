@@ -2,7 +2,9 @@ This will document how other groups access our data in the form specified in exa
 
 __Ask a service if anyone in the list is a friend:__
 
-POST to http://thought-bubble.herokuapp.com/main/checkfriends/?user=9de17f29c12e8f97bcbbd34cc908f1baba40658e
+POST to 
+
+http://thought-bubble.herokuapp.com/main/checkfriends/?user=9de17f29c12e8f97bcbbd34cc908f1baba40658e
 
 >POST /main/checkfriends/?user=ef6728777e36445d8d45d9d5125dc4c6 HTTP/1.1
 
@@ -41,7 +43,6 @@ GET to http://thought-bubble.herokuapp.com/main/getposts/
 
 >Content-Type: application/json
 
-http://thought-bubble.herokuapp.com/main/getposts/
 
     curl --request GET 'http://127.0.0.1:8000/main/getposts/'
 
@@ -87,3 +88,4 @@ __Reponds with:__
         }
         ]
     }
+
