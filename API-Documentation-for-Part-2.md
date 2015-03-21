@@ -1,0 +1,1 @@
+This will document how other groups access our data in the form specified in example-article.json.
