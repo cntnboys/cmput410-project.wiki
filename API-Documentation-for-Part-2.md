@@ -202,6 +202,21 @@ POST to http://thought-bubble.herokuapp.com/newfriendrequest
 
 __Responds with:__
 
+    # If new friend request is create
     200 OK
     
+    # If specified friend does not exist
+    Friend Request Failed: Friend does not exist.
+
+    # If that friend has already requested to be your friend then the friend request is accepted
+    'That user has already requested to be your friend. Accepting their friend request. 200 OK'
+
+    # If you have already requested to be their friend.
+    Your previous friend request to that user is still pending approval.
+
+    # If you are already friends.
+    You are already friends.
+
+    # If friend request fails.
+    Friend request failed.
 
