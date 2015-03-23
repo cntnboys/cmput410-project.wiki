@@ -39,7 +39,7 @@
 
 ### User Stories
    - [X] As an author I want to make posts.
-   - [?] As an author, posts I create can link to images. (Currently can upload images?)
+   - [X] As an author, posts I create can link to images. (Currently can upload images?)
    - [X] As a server admin, images can be hosted on my server.
    - [ ] As an author, posts I create be private to me
    - [ ] As an author, posts I create be private to another author
