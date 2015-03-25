@@ -250,6 +250,8 @@ __Responds with:__
                     "origin": "", "pubdate": "2015-03-25 20:27:34.259174+00:00",
                     "source": "", 
                     "title": "hey", 
-                     "visability": "public" 
-} ] }
+                    "visability": "public" 
+    } 
+  ] 
+}
 
