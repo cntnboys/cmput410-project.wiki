@@ -4,7 +4,7 @@
 * [Project Part 1](https://github.com/cntnboys/cmput410-project/wiki#p1)    
     * [Test Cases and Testing](https://github.com/cntnboys/cmput410-project/wiki/Testing)
     * [UI Mockup](https://github.com/cntnboys/cmput410-project/wiki/UI-Mockup)
-    * [Webservice API and Documentation](https://github.com/cntnboys/cmput410-project/wiki/Webservice)
+    * [Heroku API and Documentation](https://github.com/cntnboys/cmput410-project/wiki/Webservice)
     * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
 * [Project Part 2](https://github.com/cntnboys/cmput410-project/wiki#p2)  
     * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
