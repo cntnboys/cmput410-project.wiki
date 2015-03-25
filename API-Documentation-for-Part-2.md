@@ -231,3 +231,25 @@ __6.Get all posts of Currently Authenticated user:__
 
 GET 127.0.0.1:8000/main/author/posts2/
 
+__Responds with:__
+
+    { "posts": [ 
+    { "author": "{'url': u'thought-bubble.herokuapp.com/main/cam1/5e3a48391a7f417b8757f32cdb1ab30c/',
+                  'host': 'thought-bubble.herokuapp.com', 
+                  'displayname': 'cam1', 
+                  'id': '5e3a48391a7f417b8757f32cdb1ab30c'}",
+     "comments": [ { "author": { "displayname": "cam1",
+                                 "host": "bubble",
+                                 "id": "5e3a48391a7f417b8757f32cdb1ab30c" },
+                    "comment": "comment test", 
+                    "guid": "8839b8a9599842f3b68b3371034f7c0a", 
+                    "pubDate": "2015-03-25 20:27:42.489122+00:00" } ], 
+                    "content": "post test", "content-type": "", 
+                    "description": "", 
+                    "guid": "f944118a7eb84c77850f24639288877c", 
+                    "origin": "", "pubdate": "2015-03-25 20:27:34.259174+00:00",
+                    "source": "", 
+                    "title": "hey", 
+                     "visability": "public" 
+} ] }
+
