@@ -1,6 +1,9 @@
 
-# Public Notice: 
-``` To All Other Groups, Starting Thursday please contact Daniel Phan at djphan@ualberta.ca to get access to our API. Basic HTTP Auth has been implemented and will be deployed Wednesday Night 11:59 PM. Documentation will be updated sometime after to reflect the new curl statements ```
+> Public Notice: 
+
+      To All Other Groups, Starting Thursday please contact Daniel Phan at djphan@ualberta.ca to get access to 
+      our API. Basic HTTP Auth has been implemented and will be deployed Wednesday Night 11:59 PM. 
+      Documentation will be updated sometime after to reflect the new curl statements 
 
 This will document how other groups access our data in the form specified in example-article.json.
 
