@@ -79,7 +79,7 @@
    - [?] As a server admin, I want a restful interface for most operations
      # In Progress
    - [X] As an author, other authors cannot modify my data 
-   - [] As an author, I want to comment on posts that I can access - Comments
+   - [X] As an author, I want to comment on posts that I can access - Comments
    - [X] As an author, my server will know about my friends
    - [?] As an author, When I befriend someone it follows them, only when
      the other authors befriends me do I count as a real friend.
@@ -134,7 +134,7 @@
    - [?] friend2friend querying via GETs to http://service/friends/userid1/userid2
    - [X] implement author profiles via http://service/author/userid
    - [X] Enforce some authentication
-     -[ ] Consider HTTP Basic Auth
+     -[X] Consider HTTP Basic Auth
    - [] implement a restful API for http://service/post/postid
      - a PUT should insert/update a post
      - a POST should get the post 
