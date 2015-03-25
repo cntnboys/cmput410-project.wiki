@@ -227,3 +227,7 @@ __Responds with:__
     # If friend request fails.
     Friend request failed.
 
+__6.Get all posts of Currently Authenticated user:__ 
+
+GET 127.0.0.1:8000/main/author/posts2/
+
