@@ -2,12 +2,33 @@
 > Public Notice: 
 
       To All Other Groups, Starting Thursday please contact Daniel Phan at djphan@ualberta.ca to get access to 
-      our API. Basic HTTP Auth has been implemented and will be deployed Wednesday Night 11:59 PM. 
-      Documentation will be updated sometime after to reflect the new curl statements 
+      our API. Hot fixing the server. Expect Full functionality by 2:00 PM
 
 This will document how other groups access our data in the form specified in example-article.json.
 
-__1. Get all posts marked public on the server:__
+__1: Basic Auth:__  
+With the exception of our title page, login, register page, and contact us all module access requires basic auth to get in.
+
+For example: GET to http://thought-bubble.herokuapp.com/main/getposts/ requires authentication
+
+>GET /main/getposts HTTP/1.1
+
+>Host: thought-bubble.herokuapp.com
+
+>Authentication: < yourBase64StringHere >
+
+The Base64String is made by Base64ing the following string composition:  
+
+      'username' + ':' + 'host' + 'password'
+
+Where the host is defined as your web service. (e.g. thought-bubble.herokuapp.com is ours)
+
+In your curl you specify this as:  
+
+    curl -u username:host:password < Your Request Here >
+
+
+__2. Get all posts marked public on the server:__
 
 GET to http://thought-bubble.herokuapp.com/main/getposts/
 
@@ -16,7 +37,6 @@ GET to http://thought-bubble.herokuapp.com/main/getposts/
 >Host: thought-bubble.herokuapp.com
 
 >Content-Type: application/json
-
 
     curl --request GET 'http://127.0.0.1:8000/main/getposts/'
 
