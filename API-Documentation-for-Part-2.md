@@ -31,7 +31,7 @@ __Reponds with:__
                 "id": "ef6728777e36445d8d45d9d5125dc4c6", 
                 "url": "thought-bubble.herokuapp.com/main/ng1/ef6728777e36445d8d45d9d5125dc4c6/"
             }, 
-            "comments": [],  # No comments
+            "comments": [],  
             "content": "This is the first post!", 
             "content-type": "", 
             "description": "", 
