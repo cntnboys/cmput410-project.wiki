@@ -6,7 +6,11 @@
 
 This will document how other groups access our data in the form specified in example-article.json.
 
-__1: Basic Auth:__  Status: ```Online```  
+Table of Contents
+---
+1. [Basic Auth](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p0)
+
+__1: Basic Auth:__  Status: ```Online```  <a name=p0 />
 With the exception of our title page, login, register page, and contact us all module access requires basic auth to get in.
 
 For example: GET to http://thought-bubble.herokuapp.com/main/getposts/ requires authentication
@@ -39,7 +43,9 @@ GET to http://thought-bubble.herokuapp.com/main/getposts/
 >Content-Type: application/json
 
     curl -u <username>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/getposts/
+
 __Example Response:__
+Dan TODO: Update Example
 
     {
     "posts": [
@@ -82,7 +88,7 @@ __Example Response:__
         ]
     }
 ---
-__2.Get a reponse if friends or not__:
+__3.Get a reponse if friends or not__: Status ``Online```
 
 GET to
 
@@ -94,7 +100,9 @@ http://thought-bubble.herokuapp.com/main/getfriendstatus/?user=ef6728777e36445d8
 
 >Content-Type: application/json
 
-    curl --request GET '/main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb'
+    curl -u <username>:<host>:<password> --request GET '/main/getfriendstatus/?user=<uuid of user A>/<uuid of user B>'
+
+    eg.   curl -u admin:thought-bubble.herokuapp.com:admin --request GET '/main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6>/9e4ac346d9874b7fba14f27b26ae45bb'
 
 __Responds with:__
 
@@ -103,9 +111,12 @@ __Responds with:__
          "ef6728777e36445d8d45d9d5125dc4c6", 
          "9e4ac346d9874b7fba14f27b26ae45bb"
      ], 
-     # or NO
      "friends": "YES" 
     }
+
+  * Otherwise returns "NO" for friends
+
+
 ---
 __3.Ask a service if anyone in the list is a friend:__
 
