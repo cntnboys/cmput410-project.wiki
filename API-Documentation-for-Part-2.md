@@ -9,6 +9,9 @@ This will document how other groups access our data in the form specified in exa
 Table of Contents
 ---
 1. [Basic Auth](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p0)
+2. [Get All Posts]((https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p0)
+
+---
 
 __1: Basic Auth:__  Status: ```Online```  <a name=p0 />
 With the exception of our title page, login, register page, and contact us all module access requires basic auth to get in.
@@ -32,7 +35,7 @@ In your curl you specify this as:
     curl -u username:host:password < Your Request Here >
 
 
-__2. Get all posts marked public on the server:__ Status: ```Online ``` 
+__2. Get all posts marked public on the server:__ Status: ```Online ``` <a name=p1 />
 
 GET to http://thought-bubble.herokuapp.com/main/getposts/
 
@@ -118,7 +121,7 @@ __Responds with:__
 
 
 ---
-__3.Ask a service if anyone in the list is a friend:__
+__3.Ask a service if anyone in the list is a friend:__ Status:```Online```
 
 POST to 
 
@@ -259,7 +262,7 @@ __Responds with:__
 
 __6.Get all posts of Currently Authenticated user:__ 
 
-GET 127.0.0.1:8000/main/author/posts2/
+GET 127.0.0.1:8000/main/author/posts2/ Status:```Online```
 
 __Responds with:__
 
