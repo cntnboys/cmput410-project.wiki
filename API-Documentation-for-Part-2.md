@@ -12,7 +12,7 @@ Table of Contents
 2. [Get All Posts](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p1)
 3. [Check Response For Friends](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p2)
 4. [Check Friends](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p3)
-6. [All Posts To Currently Authenticated Author](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p6)
+6. [All Posts To Currently Authenticated Author](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p7)
 
 
 ---
