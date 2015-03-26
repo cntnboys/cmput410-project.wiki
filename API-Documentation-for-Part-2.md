@@ -39,7 +39,7 @@ In your curl you specify this as:
     curl -u username:host:password < Your Request Here >
 
 
-__2. Get all posts marked public on the server:__ Status: ```Online ``` <a name=p1 />
+__2. Get all posts marked public on the server:__ Status: ```Online ``` <a name=p1 />   
 
 GET to http://thought-bubble.herokuapp.com/main/getposts/
 
@@ -95,7 +95,7 @@ Dan TODO: Update Example
         ]
     }
 ---
-__3.Get a response if friends or not__: Status ``Online``` <a name =p2/>
+__3.Get a response if friends or not__: Status ``Online``` <a name =p2/>   
 
 GET to
 
@@ -125,7 +125,7 @@ __Responds with:__
 
 
 ---
-__4.Ask a service if anyone in the list is a friend:__ Status:```Online``` <a name =p3/>
+__4.Ask a service if anyone in the list is a friend:__ Status:```Online``` <a name =p4 />  
 
 POST to 
 
@@ -158,7 +158,7 @@ __Responds with:__
                 ] 
      }
 ----
-__4. GET Post if FOAF:__ Status:```Buggy :(```
+__5. GET Post if FOAF:__ Status:```Buggy :(```  <a name=p5 /> 
 
 POST to  http://thought-bubble.herokuapp.com/main/Foafvis/
 
@@ -220,7 +220,7 @@ __Responds with:__
             "visability": "PUBLIC"
         }
 ---  
-__5.Make a friend request POST:__ Status:```Testing```
+__6.Make a friend request POST:__ Status:```Testing``` <a name=p6 /> 
 
 POST to http://thought-bubble.herokuapp.com/newfriendrequest
 
@@ -264,9 +264,9 @@ __Responds with:__
     # If friend request fails.
     Friend request failed.
 
-__6.Get all posts of Currently Authenticated user:__ 
+__6.Get all posts of Currently Authenticated user:__   <a name=p7 />
 
-GET 127.0.0.1:8000/main/author/posts2/ Status:```Online``` <a name=p6/>
+GET 127.0.0.1:8000/main/author/posts2/ Status:```Online``` 
 
 __Responds with:__
 
