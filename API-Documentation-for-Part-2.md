@@ -6,7 +6,7 @@
 
 This will document how other groups access our data in the form specified in example-article.json.
 
-__1: Basic Auth:__  
+__1: Basic Auth:__  Status: ```Online```  
 With the exception of our title page, login, register page, and contact us all module access requires basic auth to get in.
 
 For example: GET to http://thought-bubble.herokuapp.com/main/getposts/ requires authentication
@@ -28,7 +28,7 @@ In your curl you specify this as:
     curl -u username:host:password < Your Request Here >
 
 
-__2. Get all posts marked public on the server:__
+__2. Get all posts marked public on the server:__ Status: ```Online ``` 
 
 GET to http://thought-bubble.herokuapp.com/main/getposts/
 
@@ -38,9 +38,8 @@ GET to http://thought-bubble.herokuapp.com/main/getposts/
 
 >Content-Type: application/json
 
-    curl --request GET 'http://127.0.0.1:8000/main/getposts/'
-
-__Reponds with:__
+    curl -u <username>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/getposts/
+__Example Response:__
 
     {
     "posts": [
@@ -274,4 +273,3 @@ __Responds with:__
     } 
   ] 
 }
-
