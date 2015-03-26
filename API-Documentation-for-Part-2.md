@@ -9,11 +9,15 @@ This will document how other groups access our data in the form specified in exa
 Table of Contents
 ---
 1. [Basic Auth](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p0)
-2. [Get All Posts]((https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p0)
+2. [Get All Posts](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p1)
+3. [Check Response For Friends](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p2)
+4. [Check Friends](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p3)
+6. [All Posts To Currently Authenticated Author](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p6)
+
 
 ---
 
-__1: Basic Auth:__  Status: ```Online```  <a name=p0 />
+__1: Basic Auth:__  Status: ```Online```  <a name=p0 />  
 With the exception of our title page, login, register page, and contact us all module access requires basic auth to get in.
 
 For example: GET to http://thought-bubble.herokuapp.com/main/getposts/ requires authentication
@@ -91,7 +95,7 @@ Dan TODO: Update Example
         ]
     }
 ---
-__3.Get a reponse if friends or not__: Status ``Online```
+__3.Get a response if friends or not__: Status ``Online``` <a name =p2/>
 
 GET to
 
@@ -121,7 +125,7 @@ __Responds with:__
 
 
 ---
-__3.Ask a service if anyone in the list is a friend:__ Status:```Online```
+__4.Ask a service if anyone in the list is a friend:__ Status:```Online``` <a name =p3/>
 
 POST to 
 
@@ -154,7 +158,7 @@ __Responds with:__
                 ] 
      }
 ----
-__4. GET Post if FOAF:__
+__4. GET Post if FOAF:__ Status:```Buggy :(```
 
 POST to  http://thought-bubble.herokuapp.com/main/Foafvis/
 
@@ -216,7 +220,7 @@ __Responds with:__
             "visability": "PUBLIC"
         }
 ---  
-__5.Make a friend request POST:__ 
+__5.Make a friend request POST:__ Status:```Testing```
 
 POST to http://thought-bubble.herokuapp.com/newfriendrequest
 
@@ -262,7 +266,7 @@ __Responds with:__
 
 __6.Get all posts of Currently Authenticated user:__ 
 
-GET 127.0.0.1:8000/main/author/posts2/ Status:```Online```
+GET 127.0.0.1:8000/main/author/posts2/ Status:```Online``` <a name=p6/>
 
 __Responds with:__
 
