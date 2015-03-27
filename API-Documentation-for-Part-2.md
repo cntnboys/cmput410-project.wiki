@@ -15,9 +15,10 @@ Table of Contents
 4. [Check Friends](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p3)
 5. [Get post if FOAF] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p4)
 6. [Post Friend Request] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p5)
-7. [All Posts To Currently Authenticated Author](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p6)
+7. [All Posts To Currently Authenticated Author] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p6)
 8. [Get Specific Post] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p7)
-9. [Posts from a Specific Author Visible to Currently Authenticated User](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p8)
+9. [Posts from a Specific Author Visible to Currently Authenticated User] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p8)
+
 ---
 
 __1: Basic Auth:__  Status: ```Online```  <a name=p0 />  
