@@ -303,6 +303,8 @@ GET to http://thought-bubble.herokuapp.com/main/getapost/
 
 >Content-Type: application/json
 
+    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/getapost/?postid=37c1792353234b90abe6f4c9e316fab8'
+
 __Responds with:__
 
     {
@@ -322,6 +324,37 @@ __Responds with:__
             "origin": "bubble", 
             "pubdate": "2015-03-26 21:10:11.457178+00:00", 
             "source": "http://thought-bubble.herokuapp.com/main/getapost/?=37c1792353234b90abe6f4c9e316fab8/", 
+            "title": "MRx's public", 
+            "visibility": "public"
+        }
+    ]
+    }
+
+__8. Get Posts from a Specific Author Visible to Currently Authenticated User:__ <a name=p9 />
+
+GET to http://thought-bubble.herokuapp.com/main/getauthorposts/
+
+>GET /main/getauthorposts/?authorid=d8634b9e2e304323ab18ad16eae7a9fe HTTP/1.1
+
+>Host: thought-bubble.herokuapp.com
+
+>Content-Type: application/json
+
+    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/getauthorposts/?authorid=d8634b9e2e304323ab18ad16eae7a9fe' 
+
+__Responds with:__
+
+    {
+    "posts": [
+        {
+            "author": "{'host': 'bubble', 'displayname': 'x', 'id': 'd8634b9e2e304323ab18ad16eae7a9fe', 'url': 'thought-bubble.herokuapp.com/main/x/d8634b9e2e304323ab18ad16eae7a9fe'}", 
+            "content": "pubb", 
+            "content-type": "", 
+            "description": "", 
+            "guid": "37c1792353234b90abe6f4c9e316fab8", 
+            "origin": "", 
+            "pubdate": "2015-03-26 21:10:11.457178+00:00", 
+            "source": "", 
             "title": "MRx's public", 
             "visibility": "public"
         }
