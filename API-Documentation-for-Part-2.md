@@ -293,7 +293,7 @@ __Responds with:__
   ] 
 }
 
-__7. Get a Post from a Specific Author:__ <a name=p8 /> 
+__7. Get a Specific Post:__ <a name=p8 /> 
 
 GET to http://thought-bubble.herokuapp.com/main/getapost/
 
