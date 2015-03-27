@@ -292,3 +292,38 @@ __Responds with:__
     } 
   ] 
 }
+
+__7. Get a Post from a Specific Author:__ <a name=p8 /> 
+
+GET to http://thought-bubble.herokuapp.com/main/getapost/
+
+>GET /main/getapost/?postid=37c1792353234b90abe6f4c9e316fab8 HTTP/1.1
+
+>Host: thought-bubble.herokuapp.com
+
+>Content-Type: application/json
+
+__Responds with:__
+
+    {
+    "posts": [
+        {
+            "author": {
+                "displayname": "x", 
+                "host": "thought-bubble.herokuapp.com", 
+                "id": "d8634b9e2e304323ab18ad16eae7a9fe", 
+                "url": "thought-bubble.herokuapp.com/main/x/d8634b9e2e304323ab18ad16eae7a9fe/"
+            }, 
+            "comments": "[]", 
+            "content": "pubb", 
+            "content-type": "", 
+            "description": "", 
+            "guid": "37c1792353234b90abe6f4c9e316fab8", 
+            "origin": "bubble", 
+            "pubdate": "2015-03-26 21:10:11.457178+00:00", 
+            "source": "http://thought-bubble.herokuapp.com/main/getapost/?=37c1792353234b90abe6f4c9e316fab8/", 
+            "title": "MRx's public", 
+            "visibility": "public"
+        }
+    ]
+    }
