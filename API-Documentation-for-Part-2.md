@@ -273,8 +273,8 @@ __Responds with:__
                     "title": "hey", 
                     "visability": "public" 
     } 
-  ] 
-}
+    ] 
+    }
 ---
 __7. Get a Specific Post:__ Status:```Online``` <a name=p8 /> 
 
@@ -312,6 +312,8 @@ __Responds with:__
         }
     ]
     }
+
+---
 
 __8. Get Posts from a Specific Author Visible to Currently Authenticated User:__ Status:```Online``` <a name=p9 />
 
