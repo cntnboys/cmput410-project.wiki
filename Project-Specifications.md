@@ -39,13 +39,13 @@
 
 ### User Stories
    - [X] As an author I want to make posts.
-   - [ ] As an author, posts I create can link to images. (Currently can upload images?)
+   - [X] As an author, posts I create can link to images. (Currently can upload images?)
    - [X] As a server admin, images can be hosted on my server.
-   - [ ] As an author, posts I create be private to me
-   - [ ] As an author, posts I create be private to another author
-   - [ ] As an author, posts I create be private to my friends
+   - [X] As an author, posts I create be private to me
+   - [X] As an author, posts I create be private to another author
+   - [X] As an author, posts I create be private to my friends
    - [ ] As an author, posts I create be private to friends of friends
-   - [ ] As an author, posts I create be private to only friends on my host
+   - [X] As an author, posts I create be private to only friends on my host
    - [X] As an author, posts I create can be public
    - [X] As an author, posts I make can be in simple plain text
    - [ ] As an author, posts I make can be in markdown (commonMark is good) - Part 3
@@ -53,48 +53,46 @@
    - [X] As a server admin, I want to host multiple authors on my server
    - [ ] As a server admin, I want to share or not share posts with users
      on other servers. - Part 2
-     Table : Webservice 
-     Name and URL
    - [ ] As a server admin, I want to share or not share images with users
      on other servers.
-   - [ ] As an author, I want to pull in my github activity to my "stream"
+   - [X] As an author, I want to pull in my github activity to my "stream"
    - [X] As an author, I want to post posts to my "stream"
-   - [ ] As an author, I want to delete my own posts.
+   - [ ] As an author, I want to delete my own posts. - Cam
    - [X] As an author, I want to befriend local authors
-   - [ ] As an author, I want to befriend remote authors - Part 2
+   - [?] As an author, I want to befriend remote authors 
    - [X] As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
-   - [ ] As an author, I want un-befriend local and remote authors - Part 2
+   - [ ] As an author, I want un-befriend local and remote authors - Part 2 - Brian
    - [ ] As an author, I want to be able to use my web-browser to manage
-     my profile 
+     my profile - Cam
    - [ ] As an author, I want to be able to use my web-browser to manage/author
-     my posts 
+     my posts - Dan
    - [X] As a server admin, I want to be able add, modify, and remove
      authors.
-   - [ ] As a server admin, I want to be able allow users to sign up but
-     require my OK to finally be on my server - Easy to Do Now
-   - [ ] As a server admin, I don't want to do heavy setup to get the
-     posts of my author's friends. - Part 2
+   - [X] As a server admin, I want to be able allow users to sign up but
+     require my OK to finally be on my server
+   - [X] As a server admin, I don't want to do heavy setup to get the
+     posts of my author's friends.
    - [?] As a server admin, I want a restful interface for most operations
      # In Progress
    - [X] As an author, other authors cannot modify my data 
    - [X] As an author, I want to comment on posts that I can access - Comments
    - [X] As an author, my server will know about my friends
-   - [?] As an author, When I befriend someone it follows them, only when
+   - [X] As an author, When I befriend someone it follows them, only when
      the other authors befriends me do I count as a real friend.
    - [X] As an author, I want to know if I have friend requests.
    - [X] As an author I should be able to browse the public posts of everyone
    - [X] As an author I should be able to browse the posts of others depending on my status
-   - [] As a server admin, I want to be able to add nodes to share with - Part 2
-   - [] As a server admin, I want to be able to remove nodes and stop 
-     sharing with them. - Part 2
+   - [X] As a server admin, I want to be able to add nodes to share with 
+   - [X] As a server admin, I want to be able to remove nodes and stop 
+     sharing with them.
    - [] As a server admin, I can limit nodes connecting to me via
-     authentication. - Part 2
-   - [] As a server admin, node to node connections can be authenticated
-     with HTTP Basic Auth - Part 2
-   - [] As a server admin, I can disable the node to node interfaces for
-     connections that are not authenticated! - Part 2
+     authentication. - Dan + Chuan + Ana
+   - [X] As a server admin, node to node connections can be authenticated
+     with HTTP Basic Auth 
+   - [? Half] As a server admin, I can disable the node to node interfaces for
+     connections that are not authenticated!
 
 ### Main Concepts
    - Author
@@ -131,21 +129,21 @@
    - [X] Follow the guidelines in the example-article.json for the
      URLs and services
    - [X] friend querying via POSTs to http://service/friends/userid
-   - [?] friend2friend querying via GETs to http://service/friends/userid1/userid2
+   - [X] friend2friend querying via GETs to http://service/friends/userid1/userid2
    - [X] implement author profiles via http://service/author/userid
    - [X] Enforce some authentication
      -[X] Consider HTTP Basic Auth
    - [] implement a restful API for http://service/post/postid
-     - a PUT should insert/update a post
-     - a POST should get the post 
-     - a GET should get the post
+     - a PUT should insert/update a post - Ana/+Someone 
+     -[X] a POST should get the post 
+     -[X] a GET should get the post
    - [ ] FOAF verification involves the 3 hosts of the 3 friends
      A->B->C assuming A B C reside on different hosts.
    - [X] Allow users to accept or reject friend requests
    - [X] friend requests can be made by POSTing a friend request to 
      http://service/friendrequest
    - [X] http://service/author/posts (posts that are visible to the currently authenticated user)
-   - [] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)
+   - [X] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user) 
    
 ** Take-aways
    - [ ] 1 Working Website
@@ -155,7 +153,7 @@
  
 ** Restrictions
    - [X] Use Python 2.7 or 3.3
-   - [X] Use DJango or Flask (otherwise get approval)
+   - [X] Use Django or Flask (otherwise get approval)
    - [X] Must run on one of the following:
      - [ ] Or Must run on the VMs provided
      - [X] Or Must run on Heroku
