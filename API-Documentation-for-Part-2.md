@@ -6,6 +6,7 @@
 
 This will document how other groups access our data in the form specified in example-article.json.
 
+Our Implementation of these calls can be found in [views.py](https://github.com/cntnboys/cmput410-project/blob/master/main/views.py). Additional documents can be found here for the details of our implementation.
 Table of Contents
 ---
 1. [Basic Auth](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p0)
