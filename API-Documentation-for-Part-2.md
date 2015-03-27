@@ -13,10 +13,11 @@ Table of Contents
 2. [Get All Posts](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p1)
 3. [Check Response For Friends](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p2)
 4. [Check Friends](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p3)
-6. [All Posts To Currently Authenticated Author](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p7)
-7. [Get Specific Post] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p8)
-
-
+5. [Get post if FOAF] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p4)
+6. [Post Friend Request] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p5)
+7. [All Posts To Currently Authenticated Author](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p6)
+8. [Get Specific Post] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p7)
+9. [Posts from a Specific Author Visible to Currently Authenticated User](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p8)
 ---
 
 __1: Basic Auth:__  Status: ```Online```  <a name=p0 />  
@@ -127,7 +128,7 @@ __Responds with:__
 
 
 ---
-__4.Ask a service if anyone in the list is a friend:__ Status:```Online``` <a name =p4 />  
+__4.Ask a service if anyone in the list is a friend:__ Status:```Online``` <a name =p3 />  
 
 POST to 
 
@@ -160,7 +161,7 @@ __Responds with:__
                 ] 
      }
 ----
-__5. GET Post if FOAF:__ Status:```Buggy :(```  <a name=p5 /> 
+__5. GET Post if FOAF:__ Status:```Online```  <a name=p4 /> 
 
 POST to  http://thought-bubble.herokuapp.com/main/Foafvis/
 
@@ -204,7 +205,7 @@ __Responds with:__
     }
 
 ---  
-__6.Make a friend request POST:__ Status:```Online``` <a name=p6 /> 
+__6.Make a friend request POST:__ Status:```Online``` <a name=p5 /> 
 
 POST to http://thought-bubble.herokuapp.com/newfriendrequest
 
@@ -248,7 +249,7 @@ __Responds with:__
     # If friend request fails.
     Friend request failed.
 ---
-__6.Get all posts of Currently Authenticated user:__  Status:```Online```  <a name=p7 />
+__7.Get all posts of Currently Authenticated user:__  Status:```Online```  <a name=p6 />
 
 GET 127.0.0.1:8000/main/author/posts2/ 
 
@@ -276,7 +277,7 @@ __Responds with:__
     ] 
     }
 ---
-__7. Get a Specific Post:__ Status:```Online``` <a name=p8 /> 
+__8. Get a Specific Post:__ Status:```Online``` <a name=p7 /> 
 
 GET to http://thought-bubble.herokuapp.com/main/getapost/
 
@@ -315,7 +316,7 @@ __Responds with:__
 
 ---
 
-__8. Get Posts from a Specific Author Visible to Currently Authenticated User:__ Status:```Online``` <a name=p9 />
+__9. Get Posts from a Specific Author Visible to Currently Authenticated User:__ Status:```Online``` <a name=p8 />
 
 GET to http://thought-bubble.herokuapp.com/main/getauthorposts/
 
