@@ -37,6 +37,11 @@
     - Any external source code must be referenced and documented in the README.md file
     - You make collaborate/consult with other groups in order to get your webservices to integrate with each other
 
+### TA Feedback 
+   - [] Get a JSON of all the Authors
+     -[] Get a JSON of all the Authors based on location 
+
+
 ### User Stories
    - [X] As an author I want to make posts.
    - [X] As an author, posts I create can link to images. (Currently can upload images?)
