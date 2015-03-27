@@ -16,6 +16,6 @@ Get requests (in main/views.py)
 Post requests (in main/views.py)
 
 * The functions that implement posting data to other groups (example, send authors data to confirm firendships) follow the following general guidelines
-* The headers specified are Authentication (an encoded string containing the user and password, as well as the host in the format user:host:password), the Host (same as the host in the authentication)
-* the 'requests' module is used to perform a post for a given api url (example:  r = requests.post(url, data=data, headers=headers)), the Content-Type as application/json, as well as the Accept header
+* The headers specified are Authentication (an encoded string containing the user and password, as well as the host in the format user:host:password), the Host (same as the host in the authentication), the Content-Type as application/json, as well as the Accept header
+* the 'requests' module is used to perform a post for a given api url (example:  r = requests.post(url, data=data, headers=headers))
 * the received response as a json object is loaded and processed (example: update friendship relationships)
