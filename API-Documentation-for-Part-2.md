@@ -14,6 +14,7 @@ Table of Contents
 3. [Check Response For Friends](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p2)
 4. [Check Friends](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p3)
 6. [All Posts To Currently Authenticated Author](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p7)
+7. [Get Specific Post] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p8)
 
 
 ---
@@ -169,59 +170,41 @@ POST to  http://thought-bubble.herokuapp.com/main/Foafvis/
 
 >Content-Type: application/json
 
-    curl http://127.0.0.1:8000/main/Foafvis/  -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d '{"query":"getpost",
-    "id":"85e54cf61c8d45c5ac0d7aa31d563ab0",
-    "author":{
-    "id":"ef6728777e36445d8d45d9d5125dc4c6",
-    "host":"http://127.0.0.1:8000/",
-    "displayname":"Greg"
-    },
-    "friends":[
-    "0487aae780e44ce8a614e86ea7d3d9aa",
-    "9e4ac346d9874b7fba14f27b26ae45bb"
-    ]
-    }'
+    curl -u admin:host:admin http://thought-bubble.herokuapp.com/main/Foafvis/  -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d '{"query":"getpost","id":"c5dfe13b15084fd49e08c90f8b244537",
+ "author":{
+    "id":"d8634b9e2e304323ab18ad16eae7a9fe",
+    "host":"http://thought-bubble.herokuapp.com/",
+    "displayname":"mrX"
+ },
+ "friends":[
+    "073da573c0794ddb85cfd9800dd56196",
+    "40e454acecf84e7684771031c3c78751"
+ ]
+}'
 
 __Responds with:__   
 
     {
-            "author": {
-                "displayname": "user1", 
-                "host": "thought-bubble.herokuapp.com", 
-                "id": "ef6728777e36445d8d45d9d5125dc4c6", 
-                "url": "thought-bubble.herokuapp.com/main/ng1/ef6728777e36445d8d45d9d5125dc4c6/"
-            }, 
-            "comments": [],  # No comments
-            "content": "This is the first post!", 
-            "content-type": "", 
-            "description": "", 
-            "guid": "85e54cf61c8d45c5ac0d7aa31d563ab0", 
-            "origin": "", 
-            "pubdate": "2015-03-20 06:31:16.069854+00:00", 
-            "source": "", 
-            "title": "", 
-            "visability": "PUBLIC"
-        }, 
-        {
-            "author": {
-                "displayname": "user3", 
-                "host": "thought-bubble.herokuapp.com", 
-                "id": "9e4ac346d9874b7fba14f27b26ae45bb", 
-                "url": "thought-bubble.herokuapp.com/main/ng3/9e4ac346d9874b7fba14f27b26ae45bb/"
-            }, 
-            "comments": [], 
-            "content": "Cool! This is the second post", 
-            "content-type": "", 
-            "description": "", 
-            "guid": "99d0603341fe4c49ab6edb8b5a9eaf55", 
-            "origin": "", 
-            "pubdate": "2015-03-20 06:32:31.405191+00:00", 
-            "source": "", 
-            "title": "", 
-            "visability": "PUBLIC"
-        }
+    "author": {
+        "displayname": "btrinh", 
+        "host": "thought-bubble.herokuapp.com", 
+        "id": "213f6df00cbe41bbb0e888a62d5780ae", 
+        "url": "thought-bubble.herokuapp.com/main/btrinh/213f6df00cbe41bbb0e888a62d5780ae/"
+    }, 
+    "comments": [], 
+    "content": "foaf btrinh", 
+    "content-type": "", 
+    "description": "", 
+    "guid": "c5dfe13b15084fd49e08c90f8b244537", 
+    "origin": "", 
+    "pubdate": "2015-03-26 22:58:15.822405+00:00", 
+    "source": "", 
+    "title": "btrinh FOAF", 
+    "visibility": "FOAF"
+    }
+
 ---  
-__6.Make a friend request POST:__ Status:```Testing``` <a name=p6 /> 
+__6.Make a friend request POST:__ Status:```Online``` <a name=p6 /> 
 
 POST to http://thought-bubble.herokuapp.com/newfriendrequest
 
@@ -264,10 +247,10 @@ __Responds with:__
 
     # If friend request fails.
     Friend request failed.
+---
+__6.Get all posts of Currently Authenticated user:__  Status:```Online```  <a name=p7 />
 
-__6.Get all posts of Currently Authenticated user:__   <a name=p7 />
-
-GET 127.0.0.1:8000/main/author/posts2/ Status:```Online``` 
+GET 127.0.0.1:8000/main/author/posts2/ 
 
 __Responds with:__
 
@@ -292,8 +275,8 @@ __Responds with:__
     } 
   ] 
 }
-
-__7. Get a Specific Post:__ <a name=p8 /> 
+---
+__7. Get a Specific Post:__ Status:```Online``` <a name=p8 /> 
 
 GET to http://thought-bubble.herokuapp.com/main/getapost/
 
@@ -330,7 +313,7 @@ __Responds with:__
     ]
     }
 
-__8. Get Posts from a Specific Author Visible to Currently Authenticated User:__ <a name=p9 />
+__8. Get Posts from a Specific Author Visible to Currently Authenticated User:__ Status:```Online``` <a name=p9 />
 
 GET to http://thought-bubble.herokuapp.com/main/getauthorposts/
 
