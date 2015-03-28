@@ -10,6 +10,7 @@
     * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
     * [API Documentation](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2)
     * [Views.py](https://github.com/cntnboys/cmput410-project/blob/master/main/views.py)
+    * [API Implementation Details)(https://github.com/cntnboys/cmput410-project/wiki/Implementation-Details-of-APIs-and-Tests)
 * [Project Part 3](https://github.com/cntnboys/cmput410-project/wiki#p3)  
     * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
 * [Contact Information](https://github.com/cntnboys/cmput410-project/wiki/Contact-Information)
