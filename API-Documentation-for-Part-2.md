@@ -18,6 +18,7 @@ Table of Contents
 7. [All Posts To Currently Authenticated Author] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p6)
 8. [Get Specific Post] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p7)
 9. [Posts from a Specific Author Visible to Currently Authenticated User] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p8)
+10. [Get all authors from our server location] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p9)
 
 ---
 
@@ -345,5 +346,32 @@ __Responds with:__
             "title": "MRx's public", 
             "visibility": "public"
         }
+    ]
+    }
+
+
+
+__10. Get all authors from our server location:__ Status:```Online``` <a name=p9 />
+
+GET to http://thought-bubble.herokuapp.com/main/getallauthors/
+
+>GET /main/getallauthors/ HTTP/1.1
+
+>Host: thought-bubble.herokuapp.com
+
+>Content-Type: application/json
+
+    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/getallauthors/' 
+
+__Responds with:__
+
+    {
+    "authors": [
+        {
+          {'host': 'bubble',
+               'displayname': 'x', 
+               'id': 'd8634b9e2e304323ab18ad16eae7a9fe', 
+               'url': 'thought-bubble.herokuapp.com/main/x/d8634b9e2e304323ab18ad16eae7a9fe'
+         } 
     ]
     }
