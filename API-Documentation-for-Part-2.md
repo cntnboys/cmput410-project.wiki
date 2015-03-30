@@ -368,7 +368,7 @@ __Responds with:__
     {
     "authors": [
         {
-          {'host': 'bubble',
+          {'host': 'thought-bubble.herokuapp.com',
                'displayname': 'x', 
                'id': 'd8634b9e2e304323ab18ad16eae7a9fe', 
                'url': 'thought-bubble.herokuapp.com/main/x/d8634b9e2e304323ab18ad16eae7a9fe'
