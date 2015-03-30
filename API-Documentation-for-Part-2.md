@@ -25,9 +25,9 @@ Table of Contents
 __1: Basic Auth:__  Status: ```Online```  <a name=p0 />  
 With the exception of our title page, login, register page, and contact us all module access requires basic auth to get in.
 
-For example: GET to http://thought-bubble.herokuapp.com/main/getposts/ requires authentication
+For example: GET to http://thought-bubble.herokuapp.com/main/api/getposts/ requires authentication
 
->GET /main/getposts HTTP/1.1
+>GET /main/api/getposts HTTP/1.1
 
 >Host: thought-bubble.herokuapp.com
 
@@ -46,15 +46,15 @@ In your curl you specify this as:
 
 __2. Get all posts marked public on the server:__ Status: ```Online ``` <a name=p1 />   
 
-GET to http://thought-bubble.herokuapp.com/main/getposts/
+GET to http://thought-bubble.herokuapp.com/main/api/getposts/
 
->GET /main/getposts HTTP/1.1
+>GET /main/api/getposts HTTP/1.1
 
 >Host: thought-bubble.herokuapp.com
 
 >Content-Type: application/json
 
-    curl -u <username>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/getposts/
+    curl -u <username>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/getposts/
 
 __Example Response:__
 Dan TODO: Update Example
@@ -104,17 +104,17 @@ __3.Get a response if friends or not__: Status ``Online``` <a name =p2/>
 
 GET to
 
-http://thought-bubble.herokuapp.com/main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb/
+http://thought-bubble.herokuapp.com/main/api/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb/
 
->GET /main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb/ HTTP/1.1
+>GET /main/api/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6/9e4ac346d9874b7fba14f27b26ae45bb/ HTTP/1.1
 
 >Host: thought-bubble.herokuapp.com
 
 >Content-Type: application/json
 
-    curl -u <username>:<host>:<password> --request GET '/main/getfriendstatus/?user=<uuid of user A>/<uuid of user B>'
+    curl -u <username>:<host>:<password> --request GET '/main/api/getfriendstatus/?user=<uuid of user A>/<uuid of user B>'
 
-    eg.   curl -u admin:thought-bubble.herokuapp.com:admin --request GET '/main/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6>/9e4ac346d9874b7fba14f27b26ae45bb'
+    eg.   curl -u admin:thought-bubble.herokuapp.com:admin --request GET '/main/api/getfriendstatus/?user=ef6728777e36445d8d45d9d5125dc4c6>/9e4ac346d9874b7fba14f27b26ae45bb'
 
 __Responds with:__
 
@@ -134,15 +134,15 @@ __4.Ask a service if anyone in the list is a friend:__ Status:```Online``` <a na
 
 POST to 
 
-http://thought-bubble.herokuapp.com/main/checkfriends/?user=9de17f29c12e8f97bcbbd34cc908f1baba40658e
+http://thought-bubble.herokuapp.com/main/api/checkfriends/?user=9de17f29c12e8f97bcbbd34cc908f1baba40658e
 
->POST /main/checkfriends/?user=ef6728777e36445d8d45d9d5125dc4c6/ HTTP/1.1
+>POST /main/api/checkfriends/?user=ef6728777e36445d8d45d9d5125dc4c6/ HTTP/1.1
 
 >Host: thought-bubble.herokuapp.com
 
 >Content-Type: application/json
 
-    curl http://127.0.0.1:8000/main/checkfriends/?user=ef6728777e36445d8d45d9d5125dc4c6  
+    curl http://127.0.0.1:8000/main/api/checkfriends/?user=ef6728777e36445d8d45d9d5125dc4c6  
     -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d 
     '{"query":"friends",
       "author":"ef6728777e36445d8d45d9d5125dc4c6",
@@ -165,7 +165,7 @@ __Responds with:__
 ----
 __5. GET Post if FOAF:__ Status:```Online```  <a name=p4 /> 
 
-POST to  http://thought-bubble.herokuapp.com/main/Foafvis/
+POST to  http://thought-bubble.herokuapp.com/main/api/Foafvis/
 
 >POST /main/Foafvis/ HTTP/1.1
 
@@ -173,7 +173,7 @@ POST to  http://thought-bubble.herokuapp.com/main/Foafvis/
 
 >Content-Type: application/json
 
-    curl -u admin:host:admin http://thought-bubble.herokuapp.com/main/Foafvis/  -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d '{"query":"getpost","id":"c5dfe13b15084fd49e08c90f8b244537",
+    curl -u admin:host:admin http://thought-bubble.herokuapp.com/main/api/Foafvis/  -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d '{"query":"getpost","id":"c5dfe13b15084fd49e08c90f8b244537",
  "author":{
     "id":"d8634b9e2e304323ab18ad16eae7a9fe",
     "host":"http://thought-bubble.herokuapp.com/",
@@ -209,15 +209,15 @@ __Responds with:__
 ---  
 __6.Make a friend request POST:__ Status:```Online``` <a name=p5 /> 
 
-POST to http://thought-bubble.herokuapp.com/newfriendrequest
+POST to http://thought-bubble.herokuapp.com/main/api/newfriendrequest
 
->POST /main/newfriendrequest/ HTTP/1.1
+>POST /main/api/newfriendrequest/ HTTP/1.1
 
 >Host: thought-bubble.herokuapp.com
 
 >Content-Type: application/json
 
-    curl http://127.0.0.1:8000/main/newfriendrequest/  -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d '{"query":"friendrequest",
+    curl http://127.0.0.1:8000/main/api/newfriendrequest/  -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d '{"query":"friendrequest",
     "author":{
     "id":"8d919f29c12e8f97bcbbd34cc908f19ab9496989",
     "host":"http://127.0.0.1:8000/",
@@ -253,7 +253,7 @@ __Responds with:__
 ---
 __7.Get all posts of Currently Authenticated user:__  Status:```Online```  <a name=p6 />
 
-GET 127.0.0.1:8000/main/author/posts2/ 
+GET 127.0.0.1:8000/main/api/author/posts2/ 
 
 __Responds with:__
 
@@ -281,15 +281,15 @@ __Responds with:__
 ---
 __8. Get a Specific Post:__ Status:```Online``` <a name=p7 /> 
 
-GET to http://thought-bubble.herokuapp.com/main/getapost/
+GET to http://thought-bubble.herokuapp.com/main/api/getapost/
 
->GET /main/getapost/?postid=37c1792353234b90abe6f4c9e316fab8 HTTP/1.1
+>GET /main/api/getapost/?postid=37c1792353234b90abe6f4c9e316fab8 HTTP/1.1
 
 >Host: thought-bubble.herokuapp.com
 
 >Content-Type: application/json
 
-    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/getapost/?postid=37c1792353234b90abe6f4c9e316fab8'
+    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/api/getapost/?postid=37c1792353234b90abe6f4c9e316fab8'
 
 __Responds with:__
 
@@ -320,15 +320,15 @@ __Responds with:__
 
 __9. Get Posts from a Specific Author Visible to Currently Authenticated User:__ Status:```Online``` <a name=p8 />
 
-GET to http://thought-bubble.herokuapp.com/main/getauthorposts/
+GET to http://thought-bubble.herokuapp.com/main/api/getauthorposts/
 
->GET /main/getauthorposts/?authorid=d8634b9e2e304323ab18ad16eae7a9fe HTTP/1.1
+>GET /main/api/getauthorposts/?authorid=d8634b9e2e304323ab18ad16eae7a9fe HTTP/1.1
 
 >Host: thought-bubble.herokuapp.com
 
 >Content-Type: application/json
 
-    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/getauthorposts/?authorid=d8634b9e2e304323ab18ad16eae7a9fe' 
+    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/api/getauthorposts/?authorid=d8634b9e2e304323ab18ad16eae7a9fe' 
 
 __Responds with:__
 
@@ -353,15 +353,15 @@ __Responds with:__
 
 __10. Get all authors from our server location:__ Status:```Online``` <a name=p9 />
 
-GET to http://thought-bubble.herokuapp.com/main/getallauthors/
+GET to http://thought-bubble.herokuapp.com/main/api/getallauthors/
 
->GET /main/getallauthors/ HTTP/1.1
+>GET /main/api/getallauthors/ HTTP/1.1
 
 >Host: thought-bubble.herokuapp.com
 
 >Content-Type: application/json
 
-    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/getallauthors/' 
+    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/api/getallauthors/' 
 
 __Responds with:__
 
