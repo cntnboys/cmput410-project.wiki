@@ -38,9 +38,8 @@
     - You make collaborate/consult with other groups in order to get your webservices to integrate with each other
 
 ### TA Feedback 
-   - [] Get a JSON of all the Authors
-     -[] Get a JSON of all the Authors based on location 
-
+   - [X] Get a JSON of all the Authors
+   - [X] Get a JSON of all the Authors based on location 
 
 ### User Stories
    - [X] As an author I want to make posts.
@@ -49,7 +48,7 @@
    - [X] As an author, posts I create be private to me
    - [X] As an author, posts I create be private to another author
    - [X] As an author, posts I create be private to my friends
-   - [ ] As an author, posts I create be private to friends of friends
+   - [X] As an author, posts I create be private to friends of friends
    - [X] As an author, posts I create be private to only friends on my host
    - [X] As an author, posts I create can be public
    - [X] As an author, posts I make can be in simple plain text
@@ -62,15 +61,15 @@
      on other servers.
    - [X] As an author, I want to pull in my github activity to my "stream"
    - [X] As an author, I want to post posts to my "stream"
-   - [ ] As an author, I want to delete my own posts. - Cam
+   - [X] As an author, I want to delete my own posts. 
    - [X] As an author, I want to befriend local authors
    - [?] As an author, I want to befriend remote authors 
    - [X] As an author, I want to feel safe about sharing images and
      posts with my friends -- images should not publicly accessible
      without authentication.
-   - [ ] As an author, I want un-befriend local and remote authors - Part 2 - Brian
-   - [ ] As an author, I want to be able to use my web-browser to manage
-     my profile - Cam
+   - [?] As an author, I want un-befriend local and remote authors - Part 2 - Brian
+   - [X] As an author, I want to be able to use my web-browser to manage
+     my profile 
    - [ ] As an author, I want to be able to use my web-browser to manage/author
      my posts - Dan
    - [X] As a server admin, I want to be able add, modify, and remove
@@ -92,8 +91,8 @@
    - [X] As a server admin, I want to be able to add nodes to share with 
    - [X] As a server admin, I want to be able to remove nodes and stop 
      sharing with them.
-   - [] As a server admin, I can limit nodes connecting to me via
-     authentication. - Dan + Chuan + Ana
+   - [X] As a server admin, I can limit nodes connecting to me via
+     authentication. 
    - [X] As a server admin, node to node connections can be authenticated
      with HTTP Basic Auth 
    - [? Half] As a server admin, I can disable the node to node interfaces for
