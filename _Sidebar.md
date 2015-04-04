@@ -13,6 +13,7 @@
     * [API Implementation Details](https://github.com/cntnboys/cmput410-project/wiki/Implementation-Details-of-APIs-and-Tests)
 * [Project Part 3](https://github.com/cntnboys/cmput410-project/wiki#p3)  
     * [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
+    * [API Documentation](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3)
 * [Contact Information](https://github.com/cntnboys/cmput410-project/wiki/Contact-Information)
 * [Team Meetings](https://github.com/cntnboys/cmput410-project/wiki#tm)
     * [January 23, 2015 - Slack Login](https://github.com/cntnboys/cmput410-project/wiki/Communication)
