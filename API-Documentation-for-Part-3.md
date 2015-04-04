@@ -1,8 +1,8 @@
 Table of Contents
 ---
 1. [Get Specific Post] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p0)
-2. [Get All Posts](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p1)
-3. [All Posts Visible to Currently Authenticated Author] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p2)
+2. [Get All Posts](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p1)
+3. [All Posts Visible to Currently Authenticated Author] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p2)
 4. [Posts By Author Visible to Currently Authenticated User] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p3)
 
 ---
@@ -86,6 +86,7 @@ __Responds with:__
 
 <a name=p2 /> 
 __Get posts that are visible to the currently authenticated user:__ Status: ```Online```  
+    
     curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/author/posts2/'
 
 __Responds with:__
