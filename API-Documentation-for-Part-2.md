@@ -320,15 +320,15 @@ __Responds with:__
 
 __9. Get Posts from a Specific Author Visible to Currently Authenticated User:__ Status:```Online``` <a name=p8 />
 
-GET to http://thought-bubble.herokuapp.com/main/api/getpostbyauthor/
+GET to http://thought-bubble.herokuapp.com/main/api/getpostsbyauthor/
 
->GET /main/api/getpostbyauthor/?authorid=d8634b9e2e304323ab18ad16eae7a9fe HTTP/1.1
+>GET /main/api/getpostsbyauthor/?authorid=d8634b9e2e304323ab18ad16eae7a9fe HTTP/1.1
 
 >Host: thought-bubble.herokuapp.com
 
 >Content-Type: application/json
 
-    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/api/getpostbyauthor/?authorid=d8634b9e2e304323ab18ad16eae7a9fe' 
+    curl -u admin:host:admin --request GET 'http://thought-bubble.herokuapp.com/main/api/getpostsbyauthor/?authorid=d8634b9e2e304323ab18ad16eae7a9fe' 
 
 __Responds with:__
 
