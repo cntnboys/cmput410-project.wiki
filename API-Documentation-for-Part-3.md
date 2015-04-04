@@ -10,7 +10,7 @@ Table of Contents
 <a name=p0 />
 __Get a single post:__ Status: ```Online```  
 
-    curl -u btrinh:thought-bubble.herokuapp.com:a --request GET 'http://thought-bubble.herokuapp.com/main/api/getapost/?postid=5b83757e-3eb1-4326-bf8f-df1d295bbd30'
+    curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/getapost/?postid=5b83757e-3eb1-4326-bf8f-df1d295bbd30'
 
 __Responds with:__
 
@@ -40,7 +40,7 @@ __Responds with:__
 <a name=p1 /> 
 __Get all posts marked public:__ Status: ```Online```  
 
-    curl -u btrinh:thought-bubble.herokuapp.com:a --request GET 'http://thought-bubble.herokuapp.com/main/api/getposts/'
+    curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/getposts/'
 
 __Responds with:__
 
@@ -86,7 +86,7 @@ __Responds with:__
 
 <a name=p2 /> 
 __Get posts that are visible to the currently authenticated user:__ Status: ```Online```  
-    curl -u btrinh:thought-bubble.herokuapp.com:a --request GET 'http://thought-bubble.herokuapp.com/main/api/author/posts2/'
+    curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/author/posts2/'
 
 __Responds with:__
 
