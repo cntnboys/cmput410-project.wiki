@@ -89,6 +89,7 @@ __Get posts that are visible to the currently authenticated user:__ Status: ```O
     curl -u btrinh:thought-bubble.herokuapp.com:a --request GET 'http://thought-bubble.herokuapp.com/main/api/author/posts2/'
 
 __Responds with:__
+
     "posts": [
         {
             "author": {
@@ -128,6 +129,7 @@ __Responds with:__
         }
     ]
     }
+
 <a name=p3 /> 
 __Get Posts By Author Visible to Currently Authenticated User:__ Status: ```Online```  
 
