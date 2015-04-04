@@ -1,8 +1,9 @@
 Get Posts By Author for Currently Authenticated User:
 
-curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/getpostsbyauthor/?authorid=42567a5b-81b8-4962-a9d7-2b558b9da5c9'
+    curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/getpostsbyauthor/?authorid=42567a5b-81b8-4962-a9d7-2b558b9da5c9'
 
 __Responds with:__
+
     {
     "posts": [
         {
