@@ -3,7 +3,8 @@ Table of Contents
 1. [Get Specific Post] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p0)
 2. [Get All Posts](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p1)
 3. [All Posts Visible to Currently Authenticated Author] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-2#p2)
-4. [Get Posts By Author Visible to Currently Authenticated User] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p3)
+4. [Posts By Author Visible to Currently Authenticated User] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p3)
+
 ---
 
 <a name=p0 />
