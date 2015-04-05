@@ -4,11 +4,12 @@ Table of Contents
 2. [Get All Posts](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p1)
 3. [All Posts Visible to Currently Authenticated Author] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p2)
 4. [Posts By Author Visible to Currently Authenticated User] (https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p3)
+5. [Get All Authors](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p4)
 
 ---
 
 <a name=p0 />
-__Get a single post:__ Status: ```Online```  
+__1. Get a single post:__ Status: ```Online```  
 
     curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/getapost/?postid=5b83757e-3eb1-4326-bf8f-df1d295bbd30'
 
@@ -38,7 +39,7 @@ __Responds with:__
     }
 
 <a name=p1 /> 
-__Get all posts marked public:__ Status: ```Online```  
+__2. Get all posts marked public:__ Status: ```Online```  
 
     curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/getposts/'
 
@@ -85,7 +86,7 @@ __Responds with:__
     }
 
 <a name=p2 /> 
-__Get posts that are visible to the currently authenticated user:__ Status: ```Online```  
+__3. Get posts that are visible to the currently authenticated user:__ Status: ```Online```  
     
     curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/author/posts2/'
 
@@ -132,7 +133,7 @@ __Responds with:__
     }
 
 <a name=p3 /> 
-__Get Posts By Author Visible to Currently Authenticated User:__ Status: ```Online```  
+__4. Get Posts By Author Visible to Currently Authenticated User:__ Status: ```Online```  
 
     curl -u <user>:<host>:<password> --request GET 'http://thought-bubble.herokuapp.com/main/api/getpostsbyauthor/?authorid=42567a5b-81b8-4962-a9d7-2b558b9da5c9'
 
@@ -174,5 +175,28 @@ __Responds with:__
             "title": "Hi everyone!", 
             "visibility": "public"
         }
+    ]
+    }
+
+__5. Get all authors from our server location:__ Status:```Online``` <a name=p4 />
+
+GET to http://thought-bubble.herokuapp.com/main/api/getallauthors/
+
+>GET /main/api/getallauthors/ HTTP/1.1
+
+>Host: thought-bubble.herokuapp.com
+
+>Content-Type: application/json
+
+     curl -u btrinh:thought-bubble.herokuapp.com:a 'http://thought-bubble.herokuapp.com/main/api/getallauthors/'
+
+    {
+    "authors": [
+                {
+                        "displayname": "btrinh", 
+                        "host": "thought-bubble.herokuapp.com", 
+                        "id": "42567a5b-81b8-4962-a9d7-2b558b9da5c9", 
+                        "url": "thought-bubble.herokuapp.com/main/btrinh/42567a5b-81b8-4962-a9d7-2b558b9da5c9"
+                }
     ]
     }
