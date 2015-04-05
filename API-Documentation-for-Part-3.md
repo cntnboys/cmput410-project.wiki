@@ -280,16 +280,16 @@ POST to  http://thought-bubble.herokuapp.com/main/api/Foafvis/
 >Content-Type: application/json
 
     curl -u admin:host:admin http://thought-bubble.herokuapp.com/main/api/Foafvis/  -X POST  -H "Content-Type: application/json"  -H "Accept: */*"  -d '{"query":"getpost","id":"c5dfe13b15084fd49e08c90f8b244537",
- "author":{
+    "author":{
     "id":"d8634b9e2e304323ab18ad16eae7a9fe",
     "host":"http://thought-bubble.herokuapp.com/",
     "displayname":"mrX"
- },
- "friends":[
+    },
+    "friends":[
     "073da573c0794ddb85cfd9800dd56196",
     "40e454acecf84e7684771031c3c78751"
- ]
-}'
+    ]
+    }'
 
 __Responds with:__   
 
