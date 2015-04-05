@@ -10,6 +10,7 @@ Table of Contents
 8. [Check if anyone in list is a friend](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p7)
 9. [Get Friend Status](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p8)
 10. [Basic Auth](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3#p9) 
+
 ---
 
 <a name=p0 />
