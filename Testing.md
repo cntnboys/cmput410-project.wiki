@@ -15,6 +15,8 @@ DATABASES = {
    'PORT': '',
  }
  }
+
+
 and the following must be commented out:
 DATABASES = {
      'default': {
