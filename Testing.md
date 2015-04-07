@@ -11,6 +11,9 @@ The tests are categorized into test classes that correspond to the existing mode
 ```Create author```:
  - Create two different authors and check that they exist (one with not-required fields (such as image) specified and the other with the not-required fields specified)  
 
+```Aprove and author in the system```:
+ - Update the status of an author to true (that is, author can use system)
+
 ```Create author restrictions not held```:
  - Create an author with an already existing username and check that record not created
  - Create an author with an already existing email and check that record not created  
@@ -20,10 +23,24 @@ The tests are categorized into test classes that correspond to the existing mode
 
 ```Delete author```:
  - Delete an existing author and try to access the record that no longer exists (also that the number of authors is less by one)
+
+```Tests for Nodes```:
  
+```Create node```:
+-  Create a new system node and check that it exists
+
+```Create node restrictions not held```: 
+- Create a node with an existing url and check that record not created
+ 
+```Update node```:
+ - Update the name of an existing node and check that the old version no longer exists, but the same record is updated 
+
+```Delete node```:
+ - Delete an existing node and try to access the record that no longer exists (also that the number of nodes is less by one)
+
 ```Tests for Posts```:  
 
-```Create post```
+```Create post```:
  - Create two posts for an author, with different privacy settings and check that they exist (one with not-required fields (such as image) specified and the other with the not-required fields specified)  
 
 ```Create post restrictions not held```:
@@ -32,23 +49,38 @@ The tests are categorized into test classes that correspond to the existing mode
 ```Update post```:
  - Update the content and privacy setting of an existing post and check that the old version no longer exists, but the same record is updated  
 
-```Delete author```:
+```Delete post```:
  - Delete an existing post and try to access the record that no longer exists (also that the number of posts is less by one)
+
+```Tests for GithubPosts```:  
+
+```Create github post```:
+ - Create a github post, which references an existing post of an author
+
+```Create github post restrictions not held```:
+ - Create a github post without referencing a post and check that record not created  
+
+```Update github post```:
+ - Update the content of an existing github post and check that the old version no longer exists, but the same record is updated  
+
+```Delete github post```:
+ - Delete an existing github post and try to access the record that no longer exists (also that the number of github posts is less by one)
 
 ```Tests for Friends```:  
 
 ```Create friends relationship as 'following'```:
- - Create a friends record for two authors with a flag status suggesting a 'follow' relationship (pending friendship) and check that the new record exists  
+ - Create a friends record for two authors, specifying which author follows the other by means of a flag and check that the new record exists  
 
-```Create friends relationship as 'friends'```:
- - Create a friends record for two authors with a flag status suggesting a 'friends' relationship and check that the new record exists  
+```Create friends relationship as 'friend request sent'```:
+ - Create a friends record for two authors with a friend request flag suggesting a 'pending request' relationship and check that the new record exists
+
+```Update friends relationship as 'friends'```:
+- Create a friends record for two authors with a relationship status of false and friend request flag of true
+- Update the existing friend request record, set the 'status' of the relationship to true (these authors are now friends) and check that the old version no longer exists, but the same record is updated  
 
 ```Create a friends record restrictions not held```:
  - Create a friends record with two authors that already exist together in a friends record (should be unique together) and check that record not created
- - Create a friends record but provide only one author, not two, and check that record not created  
-
-```Update friends```:
- - Update the status of an existing friends record, from 'follow' (status=false) to 'friends' (status=true) and check that the old version no longer exists, but the same record is updated  
+ - Create a friends record but provide only one author, not two, and check that record not created   
 
 ```Delete friends```:
  - Delete an existing friends record and try to access the record that no longer exists (also that the number of friends records is less by one)
