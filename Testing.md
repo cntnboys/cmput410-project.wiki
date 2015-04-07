@@ -11,7 +11,7 @@ The tests are categorized into test classes that correspond to the existing mode
 ```Create author```:
  - Create two different authors and check that they exist (one with not-required fields (such as image) specified and the other with the not-required fields specified)  
 
-```Aprove and author in the system```:
+```Aprove an author in the system```:
  - Update the status of an author to true (that is, author can use system)
 
 ```Create author restrictions not held```:
