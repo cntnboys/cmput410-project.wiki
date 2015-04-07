@@ -2,7 +2,7 @@ Running tests
 ==============
 * Our test are located in a file called ```tests.py``` in the file path: ```main/tests.py```
 * We are using built in Django testing module (TestCase).
-* To run tests do: ```python manage.py test main```
+* To run tests do: ```python manage.py test main``` (outside the 'main' directory)
 
 The tests are categorized into test classes that correspond to the existing models as follows, with the different test cases included in each. When a model object is created, it is saved into the corresponding database table (a database is created and destroyed for the tests). The test methods do not rely on the results of previous test methods - needed objects created/updated as a setup before the test specific objects made and assertions coded. The methods assertTrue/assertFalse/assertEquals are used.
 
