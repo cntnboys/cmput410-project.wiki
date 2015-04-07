@@ -4,6 +4,30 @@ Running tests
 * We are using built in Django testing module (TestCase).
 * To run tests do: ```python manage.py test main``` (outside the 'main' directory, in the cmput410-project directory)
 
+* Also, the built in django tests use sqlite3, so in settings.py the following must be uncommented:
+DATABASES = {
+   'default': {
+   'ENGINE': 'django.db.backends.sqlite3',
+   'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+   'USER': '',
+   'PASSWORD': '',
+   'HOST': '',               
+   'PORT': '',
+ }
+ }
+and the following must be commented out:
+DATABASES = {
+     'default': {
+     'ENGINE': 'django.db.backends.postgresql_psycopg2',
+     'NAME': 'deqvblu3a2v0u9',
+     'HOST': 'ec2-107-22-173-230.compute-1.amazonaws.com',
+     'USER': 'shijubeknomhcq',
+     'PASSWORD' : 'pKlULpGCjvOibbrlt0qNHOtkr4',
+     'PORT' : '5432',
+ }
+
+}
+
 The tests are categorized into test classes that correspond to the existing models as follows, with the different test cases included in each. When a model object is created, it is saved into the corresponding database table (a database is created and destroyed for the tests). The test methods do not rely on the results of previous test methods - needed objects created/updated as a setup before the test specific objects made and assertions coded. The methods assertTrue/assertFalse/assertEquals are used.
 
 ```Tests for Authors```:  
