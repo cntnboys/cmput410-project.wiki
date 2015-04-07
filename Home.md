@@ -26,6 +26,9 @@ Thought Bubble is a social blogging site developed using Django, Python, Ajax, J
 ## Project Part 3 
 * [API and Documentation](https://github.com/cntnboys/cmput410-project/wiki/API-Documentation-for-Part-3)  
 * [410 Video](https://www.youtube.com/watch?v=awG9f7hf4W4&feature=youtu.be)
+* [Project Specifications](https://github.com/cntnboys/cmput410-project/wiki/Project-Specifications)
+* [Curl Tests](https://github.com/cntnboys/cmput410-project/blob/master/curlcomms.sh)
+* [Curl Test Results](https://github.com/cntnboys/cmput410-project/blob/master/resultsApril7) 
 * [Test Cases and Testing](https://github.com/cntnboys/cmput410-project/wiki/Testing)
 
 <a name= ci/>
