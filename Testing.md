@@ -98,7 +98,7 @@ The tests are categorized into test classes that correspond to the existing mode
  - Update an existing comment's content and check that the old version no longer exists, but the same record is updated  
 
 ```Delete comment```:
- - Delete an existing comment and try to access the record that no longer not exist (also that the number of comments is less by one)
+ - Delete an existing comment and try to access the record that no longer not exists (also that the number of comments is less by one)
 
 ```Test Delete Author Delete on Cascade```:  
 
