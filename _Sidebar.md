@@ -17,7 +17,7 @@
     * [Curl Tests](https://github.com/cntnboys/cmput410-project/blob/master/curlcomms.sh)
     * [Curl Test Results](https://github.com/cntnboys/cmput410-project/blob/master/resultsApril7)  
     * [410 Video](https://www.youtube.com/watch?v=awG9f7hf4W4&feature=youtu.be)  
-* [Test Cases and Testing](https://github.com/cntnboys/cmput410-project/wiki/Testing)  
+    * [Test Cases and Testing](https://github.com/cntnboys/cmput410-project/wiki/Testing)  
 * [Contact Information](https://github.com/cntnboys/cmput410-project/wiki/Contact-Information)
 * [Team Meetings](https://github.com/cntnboys/cmput410-project/wiki#tm)
     * [January 23, 2015 - Slack Login](https://github.com/cntnboys/cmput410-project/wiki/Communication)
